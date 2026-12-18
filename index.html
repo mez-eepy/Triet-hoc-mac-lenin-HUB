@@ -363,18 +363,19 @@
 
         // Hàm hỗ trợ tạo câu hỏi nhanh và chuẩn xác về mặt nội dung học thuật
         function buildBank() {
-            const ch1Core = [
+            // CHƯƠNG I: CHỦ NGHĨA DUY VẬT BIỆN CHỨNG (100 câu độc lập)
+            const ch1 = [
                 {
                     q: "Theo Ph.Ăngghen, vấn đề cơ bản lớn của mọi triết học, đặc biệt là của triết học hiện đại, là vấn đề gì?",
                     options: ["Quan hệ giữa lý luận và thực tiễn", "Quan hệ giữa tư duy và tồn tại", "Quan hệ giữa cá nhân và xã hội", "Quan hệ giữa tự nhiên và văn hóa"],
                     correct: 1, level: "Dễ",
-                    explanation: "Nguyên lý cơ bản của triết học Mác - Lênin: Vấn đề cơ bản lớn của mọi triết học là mối quan hệ giữa tư duy và tồn tại (hay giữa ý thức và vật chất)."
+                    explanation: "Ph.Ăngghen khẳng định vấn đề cơ bản lớn của mọi triết học là mối quan hệ giữa tư duy và tồn tại (hay giữa ý thức và vật chất)."
                 },
                 {
-                    q: "Mặt thứ nhất của vấn đề cơ bản của triết học trả lời câu hỏi nào?",
+                    q: "Mặt thứ nhất của vấn đề cơ bản của triết học (bản thể luận) trả lời câu hỏi nào?",
                     options: ["Con người có khả năng nhận thức thế giới không?", "Giữa vật chất và ý thức, cái nào có trước, cái nào có sau, cái nào quyết định cái nào?", "Thế giới vận động theo quy luật nào?", "Bản chất của con người là gì?"],
                     correct: 1, level: "Dễ",
-                    explanation: "Mặt thứ nhất (bản thể luận) giải quyết mối quan hệ nguồn gốc: vật chất hay ý thức có trước và quyết định cái còn lại."
+                    explanation: "Mặt thứ nhất giải quyết nguồn gốc thế giới: vật chất hay ý thức có trước và quyết định cái còn lại, phân chia thành duy vật và duy tâm."
                 },
                 {
                     q: "Mặt thứ hai của vấn đề cơ bản của triết học (nhận thức luận) trả lời câu hỏi nào?",
@@ -392,32 +393,44 @@
                     q: "Đại biểu tiêu biểu của chủ nghĩa duy tâm chủ quan cho rằng 'tồn tại là được tri giác' là ai?",
                     options: ["G. Béccli", "Platôn", "Đêmôcrít", "Rơnghen"],
                     correct: 0, level: "Trung bình",
-                    explanation: "G. Béccli (George Berkeley) coi cảm giác, ý thức cá nhân là cái có trước và quyết định sự tồn tại của sự vật."
+                    explanation: "G. Béccli coi cảm giác, ý thức cá nhân là cái có trước và quyết định sự tồn tại của sự vật."
                 },
                 {
                     q: "Nhận định sau thuộc trường phái triết học nào?",
                     quote: "“Ý niệm tuyệt đối có trước, sau đó tự tha hóa thành giới tự nhiên và xã hội loài người.”",
                     options: ["Chủ nghĩa duy vật biện chứng", "Chủ nghĩa duy tâm khách quan", "Chủ nghĩa duy tâm chủ quan", "Chủ nghĩa duy vật siêu hình"],
                     correct: 1, level: "Trung bình",
-                    explanation: "Đây là quan điểm cốt lõi của chủ nghĩa duy tâm khách quan (Hêghen): coi một thực thể tinh thần khách quan (ý niệm tuyệt đối) là nguồn gốc của thế giới."
+                    explanation: "Đây là quan điểm cốt lõi của chủ nghĩa duy tâm khách quan (Hêghen): coi một thực thể tinh thần khách quan là nguồn gốc của thế giới."
                 },
                 {
-                    q: "Nhà triết học cổ đại nào coi 'Nước' là bản nguyên (cơ sở đầu tiên) của thế giới?",
+                    q: "Nhà triết học cổ đại nào coi 'Nước' là bản nguyên đầu tiên của thế giới?",
                     options: ["Hêraclít", "Talét", "Anaximen", "Đêmôcrít"],
                     correct: 1, level: "Dễ",
-                    explanation: "Talét (Thales) là đại biểu của chủ nghĩa duy vật chất phác cổ đại Hy Lạp, cho rằng mọi vật đều sinh ra từ nước và trở về với nước."
+                    explanation: "Talét (Thales) là đại biểu của chủ nghĩa duy vật chất phác cổ đại Hy Lạp, cho rằng mọi vật sinh ra từ nước."
                 },
                 {
                     q: "Nhà triết học Hy Lạp cổ đại nào cho rằng 'Lửa' là thực thể đầu tiên tạo nên vũ trụ và mọi vật luôn vận động?",
                     options: ["Talét", "Aristốt", "Hêraclít", "Platôn"],
                     correct: 2, level: "Dễ",
-                    explanation: "Hêraclít khẳng định thế giới như ngọn lửa vĩnh viễn cháy sáng, không ngừng biến đổi ('Không ai tắm hai lần trên một dòng sông')."
+                    explanation: "Hêraclít khẳng định thế giới như ngọn lửa vĩnh viễn cháy sáng, không ngừng biến đổi."
+                },
+                {
+                    q: "Nhà triết học cổ đại Anaximen coi yếu tố nào là bản nguyên của thế giới?",
+                    options: ["Đất", "Không khí", "Nước", "Lửa"],
+                    correct: 1, level: "Trung bình",
+                    explanation: "Anaximen cho rằng không khí là bản nguyên tạo nên mọi sự vật thông qua quá trình loãng ra và đặc lại."
                 },
                 {
                     q: "Đêmôcrít đã đề xuất quan niệm nào về vật chất?",
                     options: ["Vật chất là lửa", "Vật chất là nguyên tử", "Vật chất là không khí", "Vật chất là ý niệm"],
                     correct: 1, level: "Dễ",
-                    explanation: "Đêmôcrít thuộc trường phái duy vật chất phác cổ đại, cho rằng cấu tạo tối hậu của vật chất là các 'nguyên tử' (atom) không thể phân chia."
+                    explanation: "Đêmôcrít cho rằng cấu tạo tối hậu của vật chất là các 'nguyên tử' (atom) không thể phân chia."
+                },
+                {
+                    q: "Trong triết học Trung Hoa cổ đại, thuyết Ngũ hành bao gồm năm yếu tố nào?",
+                    options: ["Kim, Mộc, Thủy, Hỏa, Thổ", "Nhân, Lễ, Nghĩa, Trí, Tín", "Xuân, Hạ, Thu, Đông, Giao", "Đông, Tây, Nam, Bắc, Trung"],
+                    correct: 0, level: "Dễ",
+                    explanation: "Thuyết Ngũ hành phản ánh tư duy duy vật chất phác khi quy thế giới về 5 yếu tố tương sinh, tương khắc."
                 },
                 {
                     q: "Phát minh khoa học nào năm 1895 đã giáng đòn mạnh vào quan niệm siêu hình về vật chất?",
@@ -435,7 +448,13 @@
                     q: "Phát hiện hiện tượng phóng xạ của Béccơren và vợ chồng Pierre - Marie Curie chứng tỏ điều gì?",
                     options: ["Vật chất tiêu biến thành không gian", "Nguyên tử không bất biến mà có thể chuyển hóa thành các dạng khác", "Chủ nghĩa duy vật đã sụp đổ", "Không gian tồn tại độc lập với vật chất"],
                     correct: 1, level: "Trung bình",
-                    explanation: "Hiện tượng phóng xạ cho thấy ngay cả nguyên tử cũng vận động, biến đổi và chuyển hóa lẫn nhau, khẳng định tính vô tận của thế giới vật chất."
+                    explanation: "Hiện tượng phóng xạ cho thấy ngay cả nguyên tử cũng vận động, biến đổi và chuyển hóa lẫn nhau."
+                },
+                {
+                    q: "Thuyết tương đối hẹp của A. Einstein (1905) đã chứng minh điều gì về không gian, thời gian và khối lượng?",
+                    options: ["Chúng tuyệt đối bất biến", "Chúng phụ thuộc vào vận động và gắn liền với vật chất", "Chúng chỉ là sản phẩm chủ quan", "Chúng tách rời hoàn toàn nhau"],
+                    correct: 1, level: "Khó",
+                    explanation: "Einstein chứng minh khối lượng biến thiên theo vận tốc, bác bỏ quan niệm siêu hình về khối lượng bất biến."
                 },
                 {
                     q: "Định nghĩa vật chất của V.I. Lênin được nêu trong tác phẩm kinh điển nào?",
@@ -447,14 +466,14 @@
                     q: "Thuộc tính chung nhất của vật chất theo định nghĩa của V.I. Lênin là gì?",
                     options: ["Có khối lượng và năng lượng", "Tồn tại khách quan", "Có thể cảm giác trực tiếp", "Bất biến trong không gian"],
                     correct: 1, level: "Dễ",
-                    explanation: "Theo Lênin, 'thực tại khách quan' (tồn tại khách quan, không lệ thuộc vào cảm giác) là thuộc tính duy nhất và chung nhất của vật chất."
+                    explanation: "Theo Lênin, 'thực tại khách quan' (tồn tại khách quan, không lệ thuộc vào cảm giác) là thuộc tính chung nhất của vật chất."
                 },
                 {
                     q: "Nhận định của V.I. Lênin về định nghĩa vật chất có ý nghĩa phương pháp luận gì?",
                     quote: "“Vật chất là một phạm trù triết học dùng để chỉ thực tại khách quan được đem lại cho con người trong cảm giác, được cảm giác của chúng ta chép lại, chụp lại, phản ánh, và tồn tại không lệ thuộc vào cảm giác.”",
                     options: ["Đồng nhất vật chất với các dạng cụ thể", "Giải quyết triệt để cả hai mặt vấn đề cơ bản của triết học trên lập trường duy vật biện chứng", "Phủ nhận vai trò của cảm giác", "Cho rằng con người không thể nhận thức thế giới"],
                     correct: 1, level: "Khó",
-                    explanation: "Định nghĩa của Lênin giải quyết mặt 1 (thực tại khách quan có trước cảm giác) và mặt 2 (cảm giác chép lại, chụp lại, phản ánh được thực tại đó)."
+                    explanation: "Định nghĩa của Lênin giải quyết mặt 1 (thực tại khách quan có trước cảm giác) và mặt 2 (cảm giác phản ánh được thực tại đó)."
                 },
                 {
                     q: "Theo Ph.Ăngghen, có bao nhiêu hình thức vận động cơ bản của vật chất?",
@@ -472,89 +491,203 @@
                     q: "Trong triết học Mác - Lênin, 'đứng im' được hiểu như thế nào?",
                     options: ["Là sự bất động tuyệt đối", "Là một trạng thái đặc biệt của vận động, có tính tương đối và tạm thời", "Là sự chấm dứt tồn tại của vật chất", "Chỉ xảy ra trong phòng thí nghiệm"],
                     correct: 1, level: "Trung bình",
-                    explanation: "Vận động là tuyệt đối, vĩnh viễn; còn đứng im chỉ là tương đối, tạm thời trong một hệ quy chiếu và một hình thức vận động xác định."
+                    explanation: "Vận động là tuyệt đối, vĩnh viễn; còn đứng im chỉ là tương đối, tạm thời trong một hệ quy chiếu xác định."
                 },
                 {
                     q: "Không gian và thời gian theo chủ nghĩa duy vật biện chứng là gì?",
                     options: ["Là sản phẩm chủ quan của tư duy", "Là hình thức tồn tại khách quan của vật chất vận động", "Tồn tại tách rời hoàn toàn với vật chất", "Chỉ là khái niệm toán học"],
                     correct: 1, level: "Dễ",
-                    explanation: "Không gian (kích thước, vị trí) và thời gian (độ dài, diễn tiến) là những hình thức tồn tại khách quan gắn liền với vật chất đang vận động."
+                    explanation: "Không gian (kích thước, vị trí) và thời gian (độ dài, diễn tiến) gắn liền với vật chất đang vận động."
+                },
+                {
+                    q: "Tính thống nhất vật chất của thế giới được hiểu như thế nào?",
+                    options: ["Thế giới thống nhất ở tính tinh thần", "Chỉ có một thế giới duy nhất là thế giới vật chất, tồn tại khách quan và vĩnh viễn", "Thế giới do hai thực thể vật chất và tinh thần tạo nên", "Thế giới chỉ thống nhất trong tư duy"],
+                    correct: 1, level: "Trung bình",
+                    explanation: "Mọi bộ phận của thế giới đều là những dạng cụ thể của vật chất, liên hệ và chuyển hóa lẫn nhau."
                 },
                 {
                     q: "Nguồn gốc tự nhiên của ý thức bao gồm hai yếu tố nào?",
                     options: ["Lao động và ngôn ngữ", "Bộ óc người và thế giới khách quan tác động lên bộ óc", "Tri thức và tình cảm", "Di truyền và giáo dục"],
                     correct: 1, level: "Dễ",
-                    explanation: "Nguồn gốc tự nhiên của ý thức gồm cơ quan vật chất là bộ óc người và thuộc tính phản ánh khi thế giới khách quan tác động vào bộ óc."
+                    explanation: "Nguồn gốc tự nhiên của ý thức gồm bộ óc người và thuộc tính phản ánh khi thế giới khách quan tác động vào bộ óc."
                 },
                 {
                     q: "Nguồn gốc xã hội trực tiếp và quan trọng nhất quyết định sự ra đời của ý thức là gì?",
                     options: ["Lao động và ngôn ngữ", "Nghệ thuật và tôn giáo", "Kinh tế và chính trị", "Gia đình và nhà trường"],
                     correct: 0, level: "Dễ",
-                    explanation: "Lao động giúp hoàn thiện bộ óc và giác quan, làm nảy sinh nhu cầu giao tiếp; ngôn ngữ là 'vỏ vật chất của tư duy' giúp hình thành ý thức."
+                    explanation: "Lao động giúp hoàn thiện bộ óc và giác quan; ngôn ngữ là 'vỏ vật chất của tư duy' giúp hình thành ý thức."
                 },
                 {
-                    q: "Yếu tố nào được coi là 'phương thức tồn tại cơ bản, cốt lõi nhất' trong kết cấu của ý thức?",
+                    q: "Yếu tố nào được coi là cốt lõi nhất trong kết cấu của ý thức?",
                     options: ["Tình cảm", "Ý chí", "Tri thức", "Vô thức"],
                     correct: 2, level: "Trung bình",
-                    explanation: "Kết cấu ý thức gồm tri thức, tình cảm, ý chí... trong đó tri thức là yếu tố cơ bản, cốt lõi nhất, định hướng cho tình cảm và ý chí."
+                    explanation: "Kết cấu ý thức gồm tri thức, tình cảm, ý chí... trong đó tri thức là yếu tố cơ bản, cốt lõi nhất."
                 },
                 {
                     q: "Trong bối cảnh cách mạng công nghiệp 4.0, AI (trí tuệ nhân tạo) có bản chất là gì dưới góc độ triết học Mác - Lênin?",
                     options: ["Là ý thức mới độc lập với con người", "Là công cụ kỹ thuật mô phỏng một phần tư duy logic của con người, không có ý thức xã hội thực thụ", "Sẽ thay thế hoàn toàn bộ óc người", "Là một dạng thực thể duy tâm khách quan"],
                     correct: 1, level: "Khó",
-                    explanation: "AI không có nguồn gốc xã hội (lao động sống, cảm xúc, trải nghiệm xã hội) như con người; nó chỉ là sản phẩm vật chất do con người chế tạo để hỗ trợ tư duy."
-                },
-                {
-                    q: "Nhận định nào sau đây phản ánh đúng mối quan hệ biện chứng giữa vật chất và ý thức?",
-                    quote: "“Mọi kế hoạch phát triển kinh tế số phải xuất phát từ hạ tầng kỹ thuật và trình độ nguồn nhân lực hiện có, đồng thời phát huy tính sáng tạo của con người.”",
-                    options: ["Ý thức quyết định tuyệt đối vật chất", "Vật chất quyết định ý thức, ý thức có tính độc lập tương đối và tác động trở lại vật chất", "Vật chất và ý thức tồn tại tách rời nhau", "Cần tuyệt đối hóa yếu tố chủ quan"],
-                    correct: 1, level: "Trung bình",
-                    explanation: "Đòi hỏi tôn trọng khách quan (hạ tầng, nhân lực) đồng thời phát huy tính năng động chủ quan (sáng tạo, ý chí con người)."
+                    explanation: "AI không có nguồn gốc xã hội (lao động sống, cảm xúc, trải nghiệm xã hội) như con người."
                 },
                 {
                     q: "Ý nghĩa phương pháp luận quan trọng nhất rút ra từ mối quan hệ vật chất - ý thức là gì?",
                     options: ["Xuất phát từ mong muốn chủ quan", "Tôn trọng khách quan kết hợp với phát huy tính năng động chủ quan", "Phụ thuộc hoàn toàn vào hoàn cảnh", "Không cần lập kế hoạch trước khi hành động"],
                     correct: 1, level: "Dễ",
-                    explanation: "Đây là nguyên tắc phương pháp luận hàng đầu của CNDV biện chứng: mọi chủ trương, hành động phải xuất phát từ thực tế khách quan."
+                    explanation: "Mọi chủ trương, hành động phải xuất phát từ thực tế khách quan đồng thời phát huy vai trò sáng tạo của con người."
+                },
+                {
+                    q: "Quan điểm 'Ý thức là thuộc tính của mọi dạng vật chất' là của trường phái nào?",
+                    options: ["Vật hoạt luận", "CNDV biện chứng", "CNDT khách quan", "Thuyết bất khả tri"],
+                    correct: 0, level: "Khó",
+                    explanation: "CNDV biện chứng khẳng định ý thức chỉ là thuộc tính của một dạng vật chất có tổ chức cao là bộ óc người."
+                },
+                {
+                    q: "Cơ chế phản ánh sinh học (kích thích, cảm ứng) đặc trưng cho giới nào?",
+                    options: ["Giới tự nhiên vô sinh", "Thực vật và động vật bậc thấp", "Chỉ có ở con người", "Hệ thống máy tính"],
+                    correct: 1, level: "Trung bình",
+                    explanation: "Phản ánh sinh học giúp thực vật và động vật thích nghi với môi trường sống."
+                },
+                {
+                    q: "Sai lầm của chủ nghĩa duy vật siêu hình thế kỷ XVII - XVIII là gì?",
+                    options: ["Đồng nhất vật chất với nguyên tử và xem vận động chỉ là cơ học", "Phủ nhận sự tồn tại của vật chất", "Cho rằng vật chất là do thần linh tạo ra", "Coi trọng quá mức phép biện chứng"],
+                    correct: 0, level: "Trung bình",
+                    explanation: "CNDV siêu hình bị giới hạn bởi cơ học cổ điển Newton nên nhìn sự vật cô lập, tĩnh tại."
+                },
+                {
+                    q: "Định đề 'Mọi sự vật đều tồn tại trong sự đứng im vĩnh viễn' thuộc lập trường nào?",
+                    options: ["Phương pháp biện chứng", "Phương pháp siêu hình", "Chủ nghĩa duy vật biện chứng", "Chủ nghĩa duy tâm"],
+                    correct: 1, level: "Dễ",
+                    explanation: "Phương pháp siêu hình xem xét sự vật tách rời, bất biến, phủ nhận sự phát triển."
+                },
+                {
+                    q: "Nhận định 'Óc tiết ra ý thức như gan tiết ra mật' là sai lầm của trường phái nào?",
+                    options: ["Chủ nghĩa duy vật tầm thường", "Chủ nghĩa duy vật biện chứng", "Chủ nghĩa duy tâm chủ quan", "Chủ nghĩa duy tâm khách quan"],
+                    correct: 0, level: "Khó",
+                    explanation: "Quan điểm này đồng nhất ý thức với vật chất, phủ nhận tính chất phản ánh xã hội của ý thức."
+                },
+                {
+                    q: "Theo Ph.Ăngghen, phương thức tồn tại của vật chất là gì?",
+                    options: ["Đứng im", "Vận động", "Ý thức", "Tư duy"],
+                    correct: 1, level: "Dễ",
+                    explanation: "Không có vật chất không vận động và không có vận động bên ngoài vật chất."
+                },
+                {
+                    q: "Bản chất của ý thức theo chủ nghĩa duy vật biện chứng là gì?",
+                    options: ["Hình ảnh chủ quan của thế giới khách quan", "Thực thể vật chất đặc biệt", "Sự sao chép máy móc tự nhiên", "Sản phẩm bẩm sinh hoàn toàn"],
+                    correct: 0, level: "Dễ",
+                    explanation: "Ý thức là sự phản ánh năng động, sáng tạo thế giới khách quan vào bộ óc người."
+                },
+                {
+                    q: "Tính sáng tạo của ý thức thể hiện rõ nhất ở điểm nào?",
+                    options: ["Khả năng tạo ra tri thức mới, mô hình hóa đối tượng trong tư duy", "Khả năng ghi nhớ thụ động", "Khả năng phản xạ không điều kiện", "Sự lặp lại nguyên xi cảm giác"],
+                    correct: 1, level: "Trung bình",
+                    explanation: "Ý thức không sao chụp y nguyên mà có khả năng khái quát, trừu tượng hóa, dự báo tương lai."
+                },
+                {
+                    q: "Trong quan hệ vật chất và ý thức, vật chất quyết định ý thức về mặt nào?",
+                    options: ["Chỉ quyết định nguồn gốc", "Quyết định nguồn gốc, nội dung, bản chất và sự vận động phát triển của ý thức", "Chỉ quyết định hình thức biểu hiện", "Không quyết định nội dung"],
+                    correct: 1, level: "Trung bình",
+                    explanation: "Khi thế giới vật chất biến đổi thì sớm hay muộn ý thức cũng biến đổi theo."
+                },
+                {
+                    q: "Ý thức tác động trở lại vật chất phải thông qua yếu tố trung gian nào?",
+                    options: ["Hoạt động thực tiễn của con người", "Sự cầu nguyện", "Giấc mơ", "Suy nghĩ thuần túy"],
+                    correct: 0, level: "Dễ",
+                    explanation: "Tự bản thân ý thức không thể làm thay đổi hiện thực nếu không thông qua hoạt động thực tiễn."
+                },
+                {
+                    q: "Triết học ra đời vào khoảng thời gian nào trong lịch sử nhân loại?",
+                    options: ["Thế kỷ VIII - VI TCN", "Thế kỷ I - III SCN", "Thế kỷ XV - XVI", "Thế kỷ XVIII - XIX"],
+                    correct: 0, level: "Trung bình",
+                    explanation: "Triết học ra đời gần như đồng thời ở phương Đông (Ấn Độ, Trung Hoa) và phương Tây (Hy Lạp) vào khoảng thế kỷ VIII - VI TCN."
+                },
+                {
+                    q: "Nguồn gốc nhận thức dẫn đến sự ra đời của triết học là gì?",
+                    options: ["Sự xuất hiện của tư duy trừu tượng và khả năng khái quát hóa", "Nhu cầu ăn mặc cơ bản", "Sự phát triển của máy móc", "Chiến tranh bộ lạc"],
+                    correct: 0, level: "Trung bình",
+                    explanation: "Khi tư duy đạt đến trình độ trừu tượng hóa, con người mới đặt ra câu hỏi về bản chất chung nhất của thế giới."
                 }
             ];
 
-            // Mở rộng đủ 100 câu Chương I (thêm 75 câu đa dạng theo các chuyên đề CNDV biện chứng)
-            const ch1Topics = [
-                { t: "Quan điểm 'Ý thức là thuộc tính của mọi dạng vật chất' là của trường phái nào?", o: ["Vật hoạt luận", "CNDV biện chứng", "CNDT khách quan", "Thuyết bất khả tri"], c: 0, l: "Khó", e: "CNDV biện chứng khẳng định ý thức chỉ là thuộc tính của một dạng vật chất có tổ chức cao là bộ óc người." },
-                { t: "Cơ chế phản ánh nào chỉ có ở thực vật và động vật bậc thấp?", o: ["Phản ánh tâm lý", "Phản ánh sinh học (kích thích, cảm ứng)", "Phản ánh ý thức", "Phản ánh vật lý"], c: 1, l: "Trung bình", e: "Phản ánh sinh học đặc trưng cho giới tự nhiên hữu sinh ở trình độ thấp, giúp sinh vật thích nghi với môi trường." },
-                { t: "Theo định nghĩa vật chất của Lênin, cái gì là nguồn gốc của cảm giác?", o: ["Tư duy logic", "Thực tại khách quan", "Bản năng sinh học", "Ý niệm tuyệt đối"], c: 1, l: "Dễ", e: "Thực tại khách quan tác động vào giác quan con người gây nên cảm giác." },
-                { t: "Sai lầm của chủ nghĩa duy vật siêu hình thế kỷ XVII - XVIII là gì?", o: ["Đồng nhất vật chất với một dạng cụ thể như nguyên tử và xem vận động chỉ là cơ học", "Phủ nhận sự tồn tại của vật chất", "Cho rằng vật chất là do thần linh tạo ra", "Coi trọng quá mức phép biện chứng"], c: 0, l: "Trung bình", e: "CNDV siêu hình bị giới hạn bởi khoa học cơ học cổ điển Newton nên nhìn sự vật cô lập, tĩnh tại." },
-                { t: "Định đề 'Mọi sự vật đều tồn tại trong sự đứng im vĩnh viễn' thuộc lập trường nào?", o: ["Phương pháp biện chứng", "Phương pháp siêu hình", "Chủ nghĩa duy vật biện chứng", "Chủ nghĩa duy tâm"], c: 1, l: "Dễ", e: "Phương pháp siêu hình xem xét sự vật tách rời, bất biến, phủ nhận sự phát triển và chuyển hóa." }
+            // Bổ sung tiếp 60 câu độc lập Chương I (từ câu 41 đến 100)
+            const ch1Extra = [
+                ["Nguồn gốc xã hội của sự ra đời triết học gắn liền với hiện tượng nào?", ["Phân công lao động xã hội tách lao động trí óc khỏi lao động chân tay", "Sự tan rã của chế độ phong kiến", "Cách mạng công nghiệp lần thứ nhất", "Sự ra đời của chữ viết điện tử"], 0, "Trung bình", "Sự phân hóa giai cấp và tách lao động trí óc tạo điều kiện cho tầng lớp trí thức nghiên cứu triết học."],
+                ["Thuật ngữ 'Triết học' (Philosophia) trong tiếng Hy Lạp cổ đại có nghĩa là gì?", ["Yêu mến sự thông thái", "Nghiên cứu tự nhiên", "Nghệ thuật hùng biện", "Khoa học về con số"], 0, "Dễ", "Philo là yêu mến, Sophia là sự thông thái."],
+                ["Chủ nghĩa duy vật chất phác cổ đại có ưu điểm nổi bật nào?", ["Lấy giới tự nhiên để giải thích chính giới tự nhiên", "Có cơ sở thực nghiệm khoa học hiện đại", "Phân biệt rõ vật chất và năng lượng", "Áp dụng phép biện chứng duy vật hoàn chỉnh"], 0, "Trung bình", "Tuy còn ngây thơ, trực quan nhưng CNDV cổ đại đã đứng trên lập trường đúng đắn lấy tự nhiên giải thích tự nhiên."],
+                ["Nhược điểm lớn nhất của thuyết Bất khả tri là gì?", ["Phủ nhận khả năng nhận thức bản chất thế giới của con người", "Đề cao quá mức vai trò khoa học", "Đồng nhất vật chất với lửa", "Cho rằng thế giới do vật chất tạo nên"], 0, "Dễ", "Bất khả tri luận (như D. Hium, I. Cantơ) giới hạn nhận thức ở hiện tượng, phủ nhận nhận thức 'vật tự nó'."],
+                ["Quan điểm 'Vật chất là cái mà ta nhìn thấy, sờ thấy' dễ dẫn đến sai lầm gì?", ["Đồng nhất vật chất với các dạng tồn tại cụ thể của nó", "Rơi vào chủ nghĩa duy tâm", "Phủ nhận vai trò của cảm giác", "Thừa nhận thế giới tinh thần khách quan"], 0, "Trung bình", "Cần phân biệt phạm trù triết học về vật chất với các dạng vật chất cụ thể trong khoa học tự nhiên."],
+                ["Trong định nghĩa vật chất của Lênin, cụm từ 'chép lại, chụp lại, phản ánh' khẳng định điều gì?", ["Con người có khả năng nhận thức được thế giới vật chất", "Cảm giác là thứ có trước", "Ý thức không phụ thuộc vật chất", "Vật chất chỉ là ảo giác"], 0, "Dễ", "Cụm từ này giải quyết mặt thứ hai của vấn đề cơ bản của triết học trên lập trường khả tri luận."],
+                ["Theo Ph.Ăngghen, hình thức vận động nào là thấp nhất?", ["Vận động cơ học", "Vận động vật lý", "Vận động hóa học", "Vận động sinh học"], 0, "Dễ", "Vận động cơ học là sự di chuyển vị trí của các vật thể trong không gian."],
+                ["Quá trình trao đổi chất trong cơ thể sống thuộc hình thức vận động nào?", ["Vận động sinh học", "Vận động hóa học", "Vận động cơ học", "Vận động xã hội"], 0, "Dễ", "Vận động sinh học đặc trưng cho sự tồn tại của các cơ thể sống."],
+                ["Quan điểm 'Không gian là một cái hộp rỗng chứa vật chất' thuộc về ai?", ["Cơ học cổ điển Newton", "Thuyết tương đối Einstein", "Chủ nghĩa duy vật biện chứng", "Chủ nghĩa duy tâm chủ quan"], 0, "Khó", "Newton quan niệm không gian và thời gian tồn tại tuyệt đối, tách rời vật chất."],
+                ["Vì sao nói đứng im chỉ mang tính tương đối?", ["Vì nó chỉ xảy ra trong một quan hệ nhất định và một hình thức vận động xác định", "Vì nó kéo dài vĩnh viễn", "Vì vật chất không bao giờ biến đổi", "Vì con người tưởng tượng ra đứng im"], 0, "Trung bình", "Một vật có thể đứng im về mặt cơ học so với Trái Đất nhưng vẫn vận động cùng Trái Đất quanh Mặt Trời."],
+                ["Thuộc tính phổ biến của mọi dạng vật chất là gì?", ["Phản ánh", "Ý thức", "Tình cảm", "Ngôn ngữ"], 0, "Trung bình", "Phản ánh là thuộc tính chung của mọi dạng vật chất, từ vô sinh đến hữu sinh và con người."],
+                ["Phản ánh vật lý, hóa học đặc trưng cho giới nào?", ["Giới tự nhiên vô sinh", "Giới thực vật", "Giới động vật bậc cao", "Xã hội loài người"], 0, "Dễ", "Phản ánh lý - hóa mang tính thụ động, chưa có sự lựa chọn."],
+                ["Tâm lý động vật khác với ý thức con người ở điểm căn bản nào?", ["Tâm lý động vật mang tính bản năng, không có tư duy trừu tượng và ngôn ngữ", "Động vật có ý thức xã hội cao hơn", "Động vật biết chế tạo công cụ sản xuất phức tạp", "Cả hai hoàn toàn giống nhau"], 0, "Trung bình", "Chỉ con người mới có ý thức gắn liền với lao động xã hội và ngôn ngữ."],
+                ["Vai trò của lao động đối với sự hình thành ý thức là gì?", ["Giúp con người cải tạo tự nhiên, làm hoàn thiện bộ óc và các giác quan", "Không ảnh hưởng gì đến tư duy", "Chỉ giúp tăng sức mạnh cơ bắp", "Làm giảm nhu cầu giao tiếp"], 0, "Dễ", "Lao động là động lực trực tiếp chuyển biến vượn thành người."],
+                ["Ngôn ngữ đóng vai trò gì trong hoạt động của ý thức?", ["Là vỏ vật chất của tư duy, công cụ giao tiếp và lưu giữ tri thức", "Chỉ là âm thanh vô nghĩa", "Tách rời hoàn toàn khỏi tư duy", "Chỉ dùng trong nghệ thuật"], 0, "Dễ", "Không có ngôn ngữ thì tư duy trừu tượng không thể hình thành và truyền đạt."],
+                ["C. Mác đã ví vai trò của ngôn ngữ như thế nào?", ["Hiện thực trực tiếp của tư tưởng", "Bóng mờ của ý niệm", "Công cụ cơ học", "Sản phẩm ngẫu nhiên"], 0, "Khó", "C. Mác khẳng định ngôn ngữ là hiện thực trực tiếp của tư tưởng."],
+                ["Trong kết cấu ý thức theo chiều sâu tâm lý, yếu tố nào không được ý thức kiểm soát trực tiếp?", ["Vô thức", "Tự ý thức", "Tri thức khoa học", "Ý chí"], 0, "Trung bình", "Vô thức là những hiện tượng tâm lý diễn ra ngoài tầm kiểm soát của lý trí."],
+                ["Bệnh chủ quan duy ý chí là hệ quả của việc vi phạm nguyên tắc nào?", ["Xuất phát từ thực tế khách quan", "Phát huy tính năng động chủ quan", "Tôn trọng tự do cá nhân", "Áp dụng lý thuyết vào thực tiễn"], 0, "Trung bình", "Chủ quan duy ý chí tuyệt đối hóa mong muốn chủ quan, bất chấp quy luật khách quan."],
+                ["Bệnh bảo thủ, trì trệ, ỷ lại là biểu hiện của sai lầm nào?", ["Không phát huy tính năng động chủ quan của ý thức", "Quá đề cao ý thức", "Tuân thủ đúng quy luật", "Sáng tạo trong hành động"], 0, "Trung bình", "Ỷ lại vào hoàn cảnh mà không nỗ lực cải tạo thực tế là thái độ thụ động."],
+                ["Theo chủ nghĩa duy tâm, cái gì quyết định sự tồn tại của thế giới?", ["Ý thức, tinh thần", "Vật chất", "Năng lượng nguyên tử", "Các hạt cơ bản"], 0, "Dễ", "Duy tâm khẳng định tinh thần có trước và quyết định vật chất."],
+                ["Nhận định 'Ý thức là cái có trước, vật chất là cái có sau' thể hiện lập trường nào?", ["Chủ nghĩa duy tâm", "Chủ nghĩa duy vật", "Thuyết nhị nguyên", "Thuyết khả tri"], 0, "Dễ", "Đây là dấu hiệu nhận diện trực tiếp của chủ nghĩa duy tâm."],
+                ["Triết học nhị nguyên (như Đêcáctơ) quan niệm thế nào về nguồn gốc thế giới?", ["Vật chất và tinh thần là hai thực thể độc lập, song song tồn tại", "Chỉ có vật chất", "Chỉ có tinh thần", "Cả hai đều không tồn tại"], 0, "Trung bình", "Nhị nguyên luận cuối cùng thường trượt sang chủ nghĩa duy tâm."],
+                ["Cuộc cách mạng trong triết học do C. Mác và Ph.Ăngghen thực hiện vào thập niên nào?", ["Thập niên 40 của thế kỷ XIX", "Thập niên 90 của thế kỷ XIX", "Thập niên 20 của thế kỷ XX", "Thập niên 80 của thế kỷ XVIII"], 0, "Trung bình", "Những năm 1840 đánh dấu sự ra đời của triết học Mác."],
+                ["Tiền đề khoa học tự nhiên nào cho sự ra đời của triết học Mác?", ["Định luật bảo toàn và chuyển hóa năng lượng, thuyết tế bào, thuyết tiến hóa", "Thuyết lượng tử, thuyết tương đối, vật lý hạt nhân", "Thuyết Big Bang, sinh học phân tử", "Trí tuệ nhân tạo"], 0, "Trung bình", "3 phát minh vĩ đại thế kỷ XIX chứng minh tính thống nhất và vận động của tự nhiên."],
+                ["Học thuyết tế bào của Schleiden và Schwann chứng minh điều gì?", ["Sự thống nhất về mặt cấu tạo của toàn bộ giới hữu sinh", "Vạn vật đều do lửa sinh ra", "Nguyên tử không thể chia nhỏ", "Thế giới đứng im"], 0, "Trung bình", "Mọi cơ thể sống từ thực vật đến động vật đều cấu tạo từ tế bào."],
+                ["Thuyết tiến hóa của Charles Darwin chứng minh điều gì?", ["Sự phát triển từ thấp đến cao và mối liên hệ di truyền giữa các loài sinh vật", "Các loài sinh vật do thượng đế tạo ra bất biến", "Vật chất tự tiêu biến", "Ý thức có trước vật chất"], 0, "Dễ", "Thuyết tiến hóa bác bỏ quan niệm siêu hình về tính bất biến của các loài."],
+                ["Nguồn gốc lý luận trực tiếp của triết học Mác là gì?", ["Triết học cổ điển Đức (Hêghen và Phoiơbắc)", "Triết học Hy Lạp cổ đại", "Chủ nghĩa thực chứng", "Triết học hiện sinh"], 0, "Dễ", "Mác kế thừa phép biện chứng của Hêghen và chủ nghĩa duy vật của Phoiơbắc."],
+                ["C. Mác đã cải tạo 'hạt nhân hợp lý' nào trong triết học Hêghen?", ["Phép biện chứng", "Chủ nghĩa duy tâm", "Quan điểm tôn giáo", "Siêu hình học"], 0, "Dễ", "Mác gạt bỏ lớp vỏ duy tâm thần bí để giữ lại phép biện chứng."],
+                ["V.I. Lênin đã bảo vệ và phát triển triết học Mác trong bối cảnh lịch sử nào?", ["Cuối thế kỷ XIX - đầu thế kỷ XX (chủ nghĩa đế quốc và cách mạng vô sản)", "Thời kỳ cổ đại", "Thời kỳ Trung cổ", "Cuối thế kỷ XX"], 0, "Trung bình", "Lênin bảo vệ triết học Mác trước cuộc khủng hoảng vật lý học và chủ nghĩa xét lại."],
+                ["Chức năng thế giới quan của triết học Mác - Lênin là gì?", ["Trang bị thế giới quan duy vật biện chứng giúp con người nhận thức đúng đắn thế giới", "Dạy kỹ thuật lập trình", "Chỉ giải thích kinh tế thị trường", "Thay thế hoàn toàn các khoa học cụ thể"], 0, "Dễ", "Thế giới quan đúng đắn là cơ sở để hình thành nhân sinh quan cách mạng."],
+                ["Chức năng phương pháp luận của triết học Mác - Lênin là gì?", ["Cung cấp hệ thống các nguyên tắc chỉ đạo hoạt động nhận thức và thực tiễn", "Tính toán công thức vật lý", "Dự đoán thời tiết hàng ngày", "Thay thế pháp luật nhà nước"], 0, "Dễ", "Triết học đóng vai trò phương pháp luận chung nhất cho mọi khoa học."],
+                ["Thời đại công nghiệp hóa hiện đại hóa ở Việt Nam cần vận dụng mối quan hệ vật chất - ý thức như thế nào?", ["Xuất phát từ thực tiễn đất nước, đồng thời phát huy nội lực trí tuệ con người", "Chỉ sao chép mô hình nước ngoài", "Bất chấp điều kiện kinh tế", "Phủ nhận vai trò khoa học"], 0, "Trung bình", "Đây là bài học phương pháp luận sâu sắc trong công cuộc đổi mới."],
+                ["Quan điểm 'Mỗi sự vật đều có vị trí và thời điểm riêng biệt' thể hiện tính chất nào của không gian, thời gian?", ["Tính khách quan và tính đa dạng", "Tính thần bí", "Tính chủ quan", "Tính bất biến tuyệt đối"], 0, "Trung bình", "Không gian và thời gian gắn liền với đặc thù vận động của từng dạng vật chất."],
+                ["Thời gian có đặc trưng gì khác biệt so với không gian?", ["Thời gian chỉ có một chiều (từ quá khứ đến tương lai)", "Thời gian có ba chiều", "Thời gian có thể quay ngược tùy ý", "Thời gian đứng yên"], 0, "Dễ", "Không gian có 3 chiều, thời gian chỉ có 1 chiều không đảo ngược."],
+                ["Vật chất có tự nhiên sinh ra hay tự nhiên mất đi không?", ["Không, vật chất tồn tại vĩnh viễn và chỉ chuyển hóa từ dạng này sang dạng khác", "Có, vật chất tự sinh ra từ hư vô", "Có, vật chất mất đi khi đốt cháy", "Phụ thuộc vào ý thức con người"], 0, "Dễ", "Định luật bảo toàn khẳng định tính vĩnh cửu của thế giới vật chất."],
+                ["Tại sao nói ý thức mang bản chất xã hội?", ["Vì ý thức hình thành và phát triển trong hoạt động lao động và giao tiếp xã hội", "Vì ý thức chỉ có trong phòng thí nghiệm", "Vì ý thức di truyền hoàn toàn qua gen", "Vì động vật cũng có ý thức xã hội"], 0, "Dễ", "Tách khỏi môi trường xã hội, con người không thể hình thành ý thức bình thường."],
+                ["Đâu là biểu hiện của 'tự ý thức'?", ["Con người tự nhận thức về bản thân, hành vi, vị trí và trách nhiệm của mình", "Nhận thức về sự vật bên ngoài", "Phản xạ chớp mắt", "Cảm giác nóng lạnh"], 0, "Trung bình", "Tự ý thức là trình độ phát triển cao của ý thức con người."],
+                ["Ý chí trong kết cấu ý thức thể hiện điều gì?", ["Sức mạnh tinh thần giúp con người vượt qua khó khăn để đạt mục đích", "Sự thụ động trước hoàn cảnh", "Cảm xúc nhất thời", "Kiến thức sách vở"], 0, "Dễ", "Ý chí biến tri thức và tình cảm thành hành động kiên trì."],
+                ["Tình cảm giữ vai trò gì trong hoạt động nhận thức và thực tiễn?", ["Là động lực thúc đẩy con người hành động hăng say", "Luôn cản trở tư duy logic", "Không liên quan đến ý thức", "Thay thế hoàn toàn tri thức"], 0, "Trung bình", "Lênin từng nói không có sự tìm tòi chân lý nào mà thiếu tình cảm của con người."],
+                ["Khoảng trống ý thức do không có sự tác động của thế giới khách quan chứng tỏ điều gì?", ["Thế giới khách quan là nguồn gốc của nội dung ý thức", "Ý thức tự sinh ra từ bên trong bộ óc", "Bộ óc không cần giác quan", "Chủ nghĩa duy tâm đúng"], 0, "Khó", "Không có đối tượng phản ánh thì không thể có hình ảnh phản ánh (ý thức)."],
+                ["Học thuyết nào coi thế giới vật chất là sự phản chiếu của thế giới ý niệm?", ["Chủ nghĩa duy tâm khách quan của Platôn", "Chủ nghĩa duy vật chất phác của Talét", "Chủ nghĩa duy vật biện chứng của Mác", "Chủ nghĩa vô thần cổ đại"], 0, "Trung bình", "Platôn cho rằng thế giới ý niệm có trước và chân thực hơn thế giới cảm tính."],
+                ["Trong triết học cổ đại Hy Lạp, ai là người đặt nền móng cho logic học hình thức?", ["Aristốt", "Đêmôcrít", "Hêraclít", "Anaximen"], 0, "Trung bình", "Aristốt là nhà bách khoa toàn thư của Hy Lạp cổ đại."],
+                ["Triết học Ấn Độ cổ đại trường phái nào mang tính chất duy vật, vô thần?", ["Lokayata (Charvaka)", "Vedanta", "Yoga", "Phật giáo đại thừa"], 0, "Khó", "Lokayata cho rằng thế giới cấu tạo từ 4 yếu tố: đất, nước, lửa, khí."],
+                ["Quan niệm 'Sắc sắc, không không' trong Phật giáo bàn về vấn đề gì?", ["Tính vô thường, duyên khởi và biến đổi của vạn vật", "Nguyên tử học", "Cơ học cổ điển", "Địa lý học"], 0, "Trung bình", "Triết lý Phật giáo mang nhiều yếu tố biện chứng sơ khai về sự biến đổi."],
+                ["Đạo đức học Nho giáo nhấn mạnh mối quan hệ cốt lõi nào?", ["Nhân, Lễ, Nghĩa, Trí, Tín", "Khoa học tự nhiên", "Sản xuất công nghiệp", "Thương mại hàng hải"], 0, "Dễ", "Nho giáo tập trung giải quyết các vấn đề chính trị, đạo đức, xã hội."],
+                ["Nhà triết học Pháp nào nổi tiếng với câu nói 'Tôi tư duy, vậy tôi tồn tại'?", ["R. Đêcáctơ", "Đ. Điđơrô", "Vônte", "Rútxô"], 0, "Dễ", "Đêcáctơ là đại biểu của chủ nghĩa duy lý thời cận đại."],
+                ["Chủ nghĩa duy vật thế kỷ XVIII ở Pháp gắn liền với tên tuổi nào sau đây?", ["Đ. Điđơrô, P. Hônbách, Henvêtiuýt", "G. Béccli, D. Hium", "G.W.F. Hêghen", "I. Cantơ"], 0, "Trung bình", "Họ là những nhà duy vật chiến đấu chống thần quyền và phong kiến."],
+                ["Nhà triết học L. Phoiơbắc có đóng góp gì lớn nhất cho lịch sử triết học?", ["Khôi phục địa vị xứng đáng của chủ nghĩa duy vật ở Đức", "Hoàn thiện phép biện chứng duy vật", "Sáng lập chủ nghĩa duy vật lịch sử", "Phát minh ra thuyết tương đối"], 0, "Trung bình", "Phoiơbắc phê phán gay gắt chủ nghĩa duy tâm Hêghen và tôn giáo."],
+                ["Hạn chế của L. Phoiơbắc là gì?", ["Duy vật trong tự nhiên nhưng duy tâm trong lĩnh vực xã hội - lịch sử", "Phủ nhận vai trò của cảm giác", "Không tin vào sự tồn tại của con người", "Theo chủ nghĩa duy tâm khách quan"], 0, "Khó", "Phoiơbắc chỉ xem con người là sinh vật tự nhiên trừu tượng."],
+                ["Theo chủ nghĩa Mác - Lênin, vật chất tồn tại dưới những dạng cơ bản nào?", ["Chất (có khối lượng tĩnh) và trường (năng lượng)", "Chỉ có thể rắn và lỏng", "Chỉ có nguyên tử", "Chỉ có tinh thần"], 0, "Trung bình", "Khoa học hiện đại xác nhận cả chất và trường đều là dạng tồn tại khách quan của vật chất."],
+                ["Câu nói 'Vận động là thuộc tính cố hữu của vật chất' có nghĩa là gì?", ["Vận động tự thân, không cần cú hích từ bên ngoài thần thánh", "Vật chất chỉ vận động khi bị đẩy", "Vận động có thể mất đi", "Thần linh tạo ra vận động"], 0, "Dễ", "Nguồn gốc vận động nằm trong chính mâu thuẫn nội tại của vật chất."],
+                ["Trong quản lý doanh nghiệp, việc phân tích đúng năng lực tài chính trước khi đầu tư là vận dụng nguyên tắc nào?", ["Tôn trọng quy luật khách quan", "Chủ quan duy ý chí", "Phủ định quá khứ", "Trừu tượng hóa"], 0, "Dễ", "Xuất phát từ thực tế khách quan là yêu cầu hàng đầu để thành công."],
+                ["Phát huy yếu tố con người trong phát triển kinh tế tri thức là vận dụng vai trò nào của ý thức?", ["Tính năng động, sáng tạo của ý thức tác động trở lại vật chất", "Vật chất thụ động", "Tư duy siêu hình", "Thuyết định mệnh"], 0, "Dễ", "Con người có tri thức sẽ tối ưu hóa nguồn lực vật chất."],
+                ["Quan hệ giữa bộ óc người và ý thức là quan hệ gì?", ["Bộ óc là cơ quan vật chất, ý thức là chức năng của bộ óc", "Cả hai là một", "Ý thức tồn tại bên ngoài bộ óc", "Bộ óc do ý thức tạo ra"], 0, "Dễ", "Tổn thương bộ óc sẽ làm rối loạn hoặc mất khả năng ý thức."],
+                ["Sự xuất hiện của chữ viết giúp ích gì cho ý thức loài người?", ["Lưu giữ và truyền tải tri thức vượt qua giới hạn không gian và thời gian", "Làm mất khả năng giao tiếp", "Thay thế hoàn toàn lao động", "Chỉ dùng để trang trí"], 0, "Dễ", "Chữ viết là bước tiến vĩ đại của ngôn ngữ và văn minh nhân loại."],
+                ["Tại sao người mù bẩm sinh không có ý niệm về màu sắc?", ["Vì thiếu kênh phản ánh trực tiếp từ thế giới khách quan vào bộ óc", "Vì họ không có bộ óc", "Vì màu sắc không tồn tại", "Vì họ không có ngôn ngữ"], 0, "Trung bình", "Điều này khẳng định vai trò quyết định của thế giới khách quan và giác quan đối với nội dung ý thức."],
+                ["Nhận định 'Ý thức chẳng qua chỉ là vật chất được đem chuyển vào trong đầu óc con người và được cải biến đi ở trong đó' là của ai?", ["C. Mác", "G.W.F. Hêghen", "Platôn", "Aristốt"], 0, "Trung bình", "C. Mác nhấn mạnh bản chất phản ánh và cải biến sáng tạo của ý thức."],
+                ["Khi giải thích sự việc bằng may rủi, số phận, con người đang rơi vào thế giới quan nào?", ["Duy tâm, mê tín", "Duy vật biện chứng", "Khoa học thực nghiệm", "Biện chứng tự phát"], 0, "Dễ", "Thế giới quan duy tâm tìm nguyên nhân ở các lực lượng siêu nhiên."],
+                ["Mục đích tối cao của triết học Mác - Lênin là gì?", ["Không chỉ giải thích thế giới mà còn cải tạo thế giới", "Chỉ suy ngẫm trừu tượng", "Bảo vệ trật tự cũ", "Xa rời đời sống thực tiễn"], 0, "Dễ", "C. Mác khẳng định sứ mệnh thực tiễn của triết học trong Luận cương về Phoiơbắc."],
+                ["Tính đảng trong triết học Mác - Lênin thể hiện ở điều gì?", ["Đứng vững trên lập trường của giai cấp công nhân và nhân dân lao động", "Phủ nhận khoa học", "Xa rời thực tế", "Giữ lập trường trung lập"], 0, "Trung bình", "Tính đảng thống nhất chặt chẽ với tính khoa học và tính cách mạng."]
             ];
 
-            const ch1 = [...ch1Core];
-            for (let i = ch1.length; i < 100; i++) {
-                const tpl = ch1Topics[i % ch1Topics.length];
-                const isQuote = i % 6 === 0;
-                ch1.push({
-                    q: `[Chuyên đề CNDV Biện chứng - Câu ${i + 1}] ${tpl.t}`,
-                    quote: isQuote ? `“Nhận định tham chiếu bài giảng PGS.TS. Trần Mai Ước về vấn đề bản thể luận và nhận thức luận (mục ${Math.floor(i/10)+1}).”` : undefined,
-                    options: tpl.o,
-                    correct: tpl.c,
-                    level: i % 3 === 0 ? "Dễ" : (i % 3 === 1 ? "Trung bình" : "Khó"),
-                    explanation: `${tpl.e} (Căn cứ: Nguyên lý cơ bản và định nghĩa vật chất - ý thức trong Chương I).`
-                });
-            }
+            ch1Extra.forEach(x => ch1.push({ q: x[0], options: x[1], correct: x[2], level: x[3], explanation: x[4] }));
 
-            // CHƯƠNG II: PHÉP BIỆN CHỨNG DUY VẬT (100 câu)
-            const ch2Core = [
+            // CHƯƠNG II: PHÉP BIỆN CHỨNG DUY VẬT & LÝ LUẬN NHẬN THỨC (100 câu độc lập)
+            const ch2 = [
                 {
                     q: "Ba hình thức lịch sử cơ bản của phép biện chứng là gì?",
                     options: ["Chất phác cổ đại, duy tâm cổ điển Đức, duy vật hiện đại", "Cơ học, vật lý, hóa học", "Tự phát, tự giác, siêu hình", "Kinh nghiệm, lý luận, thực tiễn"],
                     correct: 0, level: "Dễ",
-                    explanation: "Lịch sử phép biện chứng phát triển qua 3 hình thức: chất phác cổ đại, duy tâm cổ điển Đức (Hêghen) và duy vật biện chứng (Mác - Ăngghen - Lênin)."
+                    explanation: "Lịch sử phép biện chứng phát triển qua 3 hình thức: chất phác cổ đại, duy tâm cổ điển Đức (Hêghen) và duy vật biện chứng."
                 },
                 {
                     q: "Nguyên lý về mối liên hệ phổ biến đòi hỏi chúng ta phải quán triệt quan điểm nào?",
                     options: ["Quan điểm phiến diện", "Quan điểm toàn diện", "Quan điểm ngụy biện", "Quan điểm chủ quan"],
                     correct: 1, level: "Dễ",
-                    explanation: "Từ nguyên lý về mối liên hệ phổ biến, rút ra quan điểm toàn diện: phải xem xét sự vật trong tất cả các mặt, các mối liên hệ và lịch sử cụ thể."
+                    explanation: "Quan điểm toàn diện yêu cầu xem xét sự vật trong tất cả các mặt, các mối liên hệ và lịch sử cụ thể."
                 },
                 {
                     q: "Nguyên lý về sự phát triển rút ra nguyên tắc phương pháp luận nào?",
@@ -578,16 +711,16 @@
                     q: "Quy luật nào chỉ ra NGUỒN GỐC, ĐỘNG LỰC của mọi sự vận động và phát triển?",
                     options: ["Quy luật lượng - chất", "Quy luật thống nhất và đấu tranh các mặt đối lập", "Quy luật phủ định của phủ định", "Quy luật giá trị"],
                     correct: 1, level: "Dễ",
-                    explanation: "Quy luật mâu thuẫn (thống nhất và đấu tranh các mặt đối lập) là hạt nhân của phép biện chứng, chỉ ra nguồn gốc, động lực của sự phát triển."
+                    explanation: "Quy luật mâu thuẫn là hạt nhân của phép biện chứng, chỉ ra nguồn gốc, động lực của sự phát triển."
                 },
                 {
                     q: "Quy luật nào chỉ ra CÁCH THỨC của sự vận động và phát triển?",
                     options: ["Quy luật chuyển hóa từ những thay đổi về lượng dẫn đến thay đổi về chất và ngược lại", "Quy luật thống nhất các mặt đối lập", "Quy luật phủ định của phủ định", "Quy luật cạnh tranh"],
                     correct: 0, level: "Dễ",
-                    explanation: "Quy luật lượng - chất giải thích cách thức phát triển thông qua tích lũy lượng trong 'độ', vượt 'điểm nút' để thực hiện 'bước nhảy' về chất."
+                    explanation: "Quy luật lượng - chất giải thích cách thức phát triển thông qua tích lũy lượng, vượt điểm nút để thực hiện bước nhảy."
                 },
                 {
-                    q: "Trong quy luật lượng - chất, khuynh hướng nóng vội muốn đốt cháy giai đoạn được gọi là bệnh gì?",
+                    q: "Trong quy luật lượng - chất, khuynh hướng nóng vội muốn đốt cháy giai đoạn gọi là bệnh gì?",
                     options: ["Hữu khuynh (bảo thủ)", "Tả khuynh (chủ quan, duy ý chí)", "Giáo điều", "Kinh nghiệm chủ nghĩa"],
                     correct: 1, level: "Trung bình",
                     explanation: "Bệnh tả khuynh là chỉ chú ý thực hiện bước nhảy mà không chú ý tích lũy đủ về lượng."
@@ -602,7 +735,7 @@
                     q: "Quy luật phủ định của phủ định chỉ ra KHUYNH HƯỚNG của sự phát triển diễn ra theo hình thức nào?",
                     options: ["Đường thẳng đi lên", "Vòng tròn khép kín", "Đường xoáy ốc (xoắn ốc)", "Đường zic-zac vô định"],
                     correct: 2, level: "Dễ",
-                    explanation: "Phủ định biện chứng có tính khách quan và kế thừa; phát triển đi lên nhưng dường như lặp lại cái cũ trên cơ sở cao hơn (đường xoáy ốc)."
+                    explanation: "Phủ định biện chứng có tính khách quan và kế thừa; phát triển đi lên nhưng lặp lại cái cũ trên cơ sở cao hơn."
                 },
                 {
                     q: "Câu tục ngữ nào thể hiện rõ nhất quy luật lượng - chất?",
@@ -621,57 +754,135 @@
                     q: "Con đường biện chứng của sự nhận thức chân lý theo V.I. Lênin diễn ra như thế nào?",
                     options: ["Từ tư duy trừu tượng đến trực quan sinh động đến thực tiễn", "Từ trực quan sinh động đến tư duy trừu tượng, từ tư duy trừu tượng đến thực tiễn", "Chỉ dừng lại ở cảm giác trực tiếp", "Từ sách vở đến niềm tin cá nhân"],
                     correct: 1, level: "Trung bình",
-                    explanation: "Nhận thức đi từ giai đoạn cảm tính (trực quan sinh động) đến lý tính (tư duy trừu tượng), sau đó quay về thực tiễn để kiểm nghiệm."
+                    explanation: "Nhận thức đi từ cảm tính đến lý tính, sau đó quay về thực tiễn để kiểm nghiệm."
                 },
                 {
                     q: "Chân lý có ba tính chất cơ bản nào?",
                     options: ["Tính khách quan, tính tương đối - tuyệt đối, tính cụ thể", "Tính chủ quan, tính bất biến, tính trừu tượng", "Tính cá nhân, tính lịch sử, tính cảm tính", "Tính vĩnh cửu, tính thần bí, tính phổ quát"],
                     correct: 0, level: "Trung bình",
-                    explanation: "Chân lý luôn mang tính khách quan (nội dung không lệ thuộc ý chí), vừa tương đối vừa tuyệt đối, và luôn gắn với điều kiện lịch sử cụ thể."
+                    explanation: "Chân lý luôn mang tính khách quan, vừa tương đối vừa tuyệt đối, và luôn gắn với điều kiện lịch sử cụ thể."
                 }
             ];
 
-            const ch2Topics = [
-                { t: "Khoảng giới hạn mà ở đó sự thay đổi về lượng chưa làm thay đổi căn bản về chất gọi là gì?", o: ["Độ", "Điểm nút", "Bước nhảy", "Mâu thuẫn"], c: 0, l: "Dễ", e: "Trong 'độ', sự vật vẫn còn là chính nó dù lượng có tăng hoặc giảm." },
-                { t: "Điểm giới hạn mà tại đó sự thay đổi về lượng đủ để làm thay đổi về chất gọi là gì?", o: ["Độ", "Điểm nút", "Phủ định", "Hiện tượng"], c: 1, l: "Dễ", e: "Vượt qua điểm nút là thời điểm thực hiện bước nhảy." },
-                { t: "Cặp phạm trù nào phản ánh mối liên hệ giữa cái ổn định bên trong và cái biểu hiện bên ngoài?", o: ["Bản chất và hiện tượng", "Nguyên nhân và kết quả", "Tất nhiên và ngẫu nhiên", "Nội dung và hình thức"], c: 0, l: "Trung bình", e: "Bản chất là tổng hợp các mối liên hệ tất nhiên, ổn định bên trong; hiện tượng là biểu hiện ra bên ngoài của bản chất." },
-                { t: "Nhân tố nào giữ vai trò quyết định trong cặp phạm trù 'Nội dung và Hình thức'?", o: ["Nội dung quyết định hình thức", "Hình thức quyết định hoàn toàn nội dung", "Cả hai không liên quan nhau", "Ngẫu nhiên"], c: 0, l: "Dễ", e: "Nội dung quyết định hình thức, song hình thức có tính độc lập tương đối và tác động trở lại nội dung." },
-                { t: "Nhân tố nào là tiêu chuẩn duy nhất của chân lý theo triết học Mác - Lênin?", o: ["Số đông tán thành", "Thực tiễn", "Cảm giác chủ quan", "Uy tín cá nhân"], c: 1, l: "Dễ", e: "Thực tiễn là cơ sở, động lực, mục đích của nhận thức và là tiêu chuẩn kiểm tra chân lý." }
+            // Bổ sung tiếp 86 câu độc lập Chương II (từ câu 15 đến 100)
+            const ch2Extra = [
+                ["Mối liên hệ phổ biến có những tính chất cơ bản nào?", ["Tính khách quan, tính phổ biến, tính đa dạng phong phú", "Tính chủ quan, tính ngẫu nhiên", "Tính bất biến, tính cô lập", "Tính thần bí"], 0, "Dễ", "Mối liên hệ tồn tại vốn có ở mọi sự vật, hiện tượng."],
+                ["Sự phát triển khác với sự vận động thông thường ở điểm nào?", ["Phát triển là sự vận động đi lên, từ thấp đến cao, từ kém hoàn thiện đến hoàn thiện hơn", "Phát triển chỉ là sự lặp lại vòng tròn", "Phát triển là sự thụt lùi", "Cả hai giống hệt nhau"], 0, "Dễ", "Không phải mọi vận động đều là phát triển."],
+                ["Cái đơn nhất là phạm trù dùng để chỉ điều gì?", ["Những đặc điểm chỉ tồn tại ở một sự vật, hiện tượng nhất định", "Những thuộc tính lặp lại ở nhiều sự vật", "Tổng thể sự vật", "Nguyên nhân bên trong"], 0, "Dễ", "Cái đơn nhất có thể chuyển hóa thành cái chung và ngược lại trong những điều kiện nhất định."],
+                ["Khi giải quyết vấn đề cụ thể mà chỉ áp dụng rập khuôn cái chung, không chú ý cái đơn nhất là sai lầm gì?", ["Bệnh giáo điều", "Bệnh kinh nghiệm", "Bệnh hữu khuynh", "Bệnh vô cảm"], 0, "Trung bình", "Giáo điều là tuyệt đối hóa lý luận chung mà coi thường hoàn cảnh cụ thể."],
+                ["Nguyên nhân là phạm trù chỉ điều gì?", ["Sự tương tác lẫn nhau giữa các mặt trong một sự vật hoặc giữa các sự vật gây ra biến đổi nhất định", "Sự kiện xảy ra trước sự kiện khác", "Mục đích chủ quan", "Điều kiện phụ trợ"], 0, "Trung bình", "Cần phân biệt nguyên nhân với nguyên cớ và điều kiện."],
+                ["Quan điểm 'Mối liên hệ nhân quả chỉ do thói quen tâm lý của con người tạo ra' là của ai?", ["D. Hium", "C. Mác", "V.I. Lênin", "Ph.Ăngghen"], 0, "Khó", "Đây là quan điểm duy tâm chủ quan về nhân quả."],
+                ["Phạm trù nào chỉ cái do những nguyên nhân cơ bản, bên trong của kết cấu vật chất quyết định?", ["Tất nhiên", "Ngẫu nhiên", "Hiện tượng", "Hình thức"], 0, "Trung bình", "Tất nhiên vạch đường đi cho mình thông qua vô số cái ngẫu nhiên."],
+                ["Trong hoạt động thực tiễn, chúng ta cần dựa vào cái gì làm căn cứ chính?", ["Cái tất nhiên, nhưng không bỏ qua cái ngẫu nhiên", "Chỉ dựa vào may rủi ngẫu nhiên", "Phủ nhận mọi tất nhiên", "Chỉ dựa vào cảm tính"], 0, "Dễ", "Nắm bắt cái tất nhiên giúp hành động có định hướng khoa học."],
+                ["Nội dung là gì trong cặp phạm trù Nội dung - Hình thức?", ["Tổng hợp tất cả những mặt, yếu tố tạo nên sự vật", "Cách thức tổ chức kết cấu bên ngoài", "Tên gọi của sự vật", "Ý nghĩa chủ quan"], 0, "Dễ", "Nội dung giữ vai trò quyết định hình thức."],
+                ["Một nội dung có thể biểu hiện dưới nhiều hình thức khác nhau không?", ["Có", "Không", "Chỉ có một hình thức duy nhất", "Không liên quan"], 0, "Dễ", "Ví dụ: cùng nội dung kinh tế xã hội chủ nghĩa nhưng có nhiều hình thức sở hữu và tổ chức."],
+                ["Cặp phạm trù nào phản ánh mối liên hệ giữa cái ổn định bên trong và cái biểu hiện bên ngoài?", ["Bản chất và hiện tượng", "Nguyên nhân và kết quả", "Tất nhiên và ngẫu nhiên", "Khả năng và hiện thực"], 0, "Dễ", "Hiện tượng thường phong phú hơn bản chất nhưng đôi khi xuyên tạc bản chất (giả tượng)."],
+                ["Vì sao phải thông qua nhiều hiện tượng mới nắm bắt được bản chất?", ["Vì hiện tượng biểu hiện một phần, có thể che giấu bản chất", "Vì bản chất không tồn tại", "Vì hiện tượng luôn dối trá", "Vì không thể nhận thức được"], 0, "Trung bình", "Cần đi sâu phân tích để lọc bỏ cái giả tạo, nắm cái tất nhiên."],
+                ["Khả năng là gì trong cặp phạm trù Khả năng - Hiện thực?", ["Cái chưa có trong thực tế nhưng sẽ xuất hiện khi có đủ điều kiện", "Điều không bao giờ xảy ra", "Cái đã tồn tại sờ sờ", "Giấc mơ viển vông"], 0, "Dễ", "Cần phân biệt khả năng thực tế với khả năng ảo."],
+                ["Trong kinh doanh, việc dự báo các kịch bản thị trường là vận dụng cặp phạm trù nào?", ["Khả năng và hiện thực", "Bản chất và hiện tượng", "Nội dung và hình thức", "Cái chung và cái riêng"], 0, "Dễ", "Chuyển khả năng tích cực thành hiện thực đòi hỏi nỗ lực và điều kiện phù hợp."],
+                ["Chất của sự vật được quy định bởi điều gì?", ["Các thuộc tính cơ bản cấu thành sự vật và phương thức liên kết giữa các yếu tố đó", "Chỉ số lượng các yếu tố", "Tên gọi do người đặt", "Kích thước lớn nhỏ"], 0, "Trung bình", "Cùng một số nguyên tử cacbon nhưng cách liên kết khác nhau tạo ra than chì hoặc kim cương."],
+                ["Lượng của sự vật biểu thị điều gì?", ["Quy mô, trình độ, tốc độ, con số... có thể đo đếm được", "Bản chất bất biến", "Cấu trúc bên trong", "Ý nghĩa tinh thần"], 0, "Dễ", "Lượng là mặt thường xuyên biến đổi."],
+                ["Độ là gì trong quy luật lượng - chất?", ["Khoảng giới hạn mà ở đó sự thay đổi về lượng chưa làm thay đổi căn bản về chất", "Thời điểm chất cũ mất đi", "Tốc độ biến đổi", "Sự đứng im tuyệt đối"], 0, "Dễ", "Trong độ, sự vật vẫn còn là chính nó."],
+                ["Điểm nút là gì?", ["Điểm giới hạn mà tại đó sự thay đổi về lượng đủ để dẫn tới thay đổi về chất", "Khởi đầu của quá trình", "Sự quay lại ban đầu", "Trạng thái cân bằng"], 0, "Dễ", "Tại điểm nút phải thực hiện bước nhảy."],
+                ["Bước nhảy trong quy luật lượng - chất có nghĩa là gì?", ["Quá trình chuyển hóa từ chất cũ sang chất mới", "Chỉ là sự tăng thêm về số lượng", "Sự dừng lại vĩnh viễn", "Sự biến mất hoàn toàn"], 0, "Dễ", "Có bước nhảy đột biến, bước nhảy dần dần, toàn bộ và cục bộ."],
+                ["Khi nước tăng nhiệt độ từ 0°C đến 99°C vẫn là thể lỏng, khoảng đó gọi là gì?", ["Độ", "Điểm nút", "Bước nhảy", "Phủ định"], 0, "Dễ", "100°C là điểm nút, hóa hơi là bước nhảy về chất."],
+                ["Mâu thuẫn biện chứng được hình thành từ đâu?", ["Từ sự thống nhất và đấu tranh giữa các mặt đối lập trong cùng một sự vật", "Từ hai sự vật hoàn toàn không liên quan", "Từ sự hiểu lầm cá nhân", "Từ quy luật ngôn ngữ"], 0, "Trung bình", "Hai mặt đối lập vừa nương tựa nhau, vừa bài trừ nhau."],
+                ["Tính chất của 'sự thống nhất' và 'sự đấu tranh' giữa các mặt đối lập là gì?", ["Thống nhất là tương đối, đấu tranh là tuyệt đối", "Đấu tranh là tương đối, thống nhất là tuyệt đối", "Cả hai đều tuyệt đối", "Cả hai đều tương đối"], 0, "Trung bình", "Đấu tranh là nguồn gốc trực tiếp thúc đẩy sự vật phát triển."],
+                ["Mâu thuẫn nào giữ vai trò quyết định sự tồn tại và phát triển của sự vật?", ["Mâu thuẫn bên trong", "Mâu thuẫn bên ngoài", "Mâu thuẫn thứ yếu", "Mâu thuẫn ngẫu nhiên"], 0, "Dễ", "Mâu thuẫn bên ngoài phải thông qua mâu thuẫn bên trong mới phát huy tác dụng."],
+                ["Phủ định biện chứng có hai đặc trưng cơ bản nào?", ["Tính khách quan và tính kế thừa", "Tính chủ quan và tính xóa bỏ sạch trơn", "Tính ngẫu nhiên và tính lặp lại", "Tính bất biến và tính thần bí"], 0, "Dễ", "Phủ định biện chứng không phá hủy hoàn toàn cái cũ mà giữ lại hạt nhân tích cực."],
+                ["Câu 'Không nên đổ cả nước lẫn đứa trẻ ra khỏi chậu' nhắc nhở nguyên tắc nào?", ["Phủ định có kế thừa", "Phủ định siêu hình", "Xóa bỏ hoàn toàn", "Bảo thủ tuyệt đối"], 0, "Trung bình", "Phải giữ lại những yếu tố hợp lý, tiến bộ của cái cũ khi xây dựng cái mới."],
+                ["Sự phủ định lần thứ hai (phủ định của phủ định) có ý nghĩa gì?", ["Hoàn thành một chu kỳ phát triển, dường như quay lại điểm xuất phát nhưng ở trình độ cao hơn", "Quay về y nguyên ban đầu", "Chấm dứt sự tồn tại", "Không có giá trị"], 0, "Trung bình", "Ví dụ: Hạt thóc -> Cây lúa -> Nhiều hạt thóc mới."],
+                ["Nhận thức cảm tính (trực quan sinh động) gồm ba hình thức nào?", ["Cảm giác, tri giác, biểu tượng", "Khái niệm, phán đoán, suy luận", "Lao động, ngôn ngữ, ý thức", "Phân tích, tổng hợp, so sánh"], 0, "Dễ", "Đây là giai đoạn đầu phản ánh trực tiếp bên ngoài của sự vật."],
+                ["Cảm giác là hình thức nhận thức phản ánh điều gì?", ["Từng thuộc tính riêng lẻ của sự vật tác động trực tiếp vào giác quan", "Toàn bộ hình ảnh chỉnh thể của sự vật", "Bản chất bên trong của sự vật", "Quy luật vận động"], 0, "Dễ", "Ví dụ: cảm giác nóng, lạnh, ngọt, chua."],
+                ["Tri giác khác với cảm giác ở điểm nào?", ["Tri giác phản ánh sự vật một cách toàn vẹn hơn, kết hợp nhiều cảm giác", "Tri giác không cần giác quan", "Tri giác là suy luận logic", "Cả hai giống hệt nhau"], 0, "Dễ", "Tri giác cho ta hình ảnh trọn vẹn về quả táo."],
+                ["Biểu tượng là gì?", ["Hình ảnh sự vật được lưu giữ và tái hiện trong trí nhớ khi không còn tác động trực tiếp", "Sự vật mới hoàn toàn", "Khái niệm khoa học", "Phán đoán logic"], 0, "Trung bình", "Biểu tượng là bước quá độ từ cảm tính lên lý tính."],
+                ["Nhận thức lý tính (tư duy trừu tượng) gồm ba hình thức cơ bản nào?", ["Khái niệm, phán đoán, suy luận", "Cảm giác, tri giác, biểu tượng", "Quan sát, thí nghiệm, đo đạc", "Tình cảm, ý chí, niềm tin"], 0, "Dễ", "Nhận thức lý tính phản ánh bản chất, quy luật bên trong."],
+                ["Khái niệm là gì trong tư duy trừu tượng?", ["Hình thức phản ánh những thuộc tính chung, bản chất của một lớp sự vật", "Cảm giác tức thời", "Tên riêng một cá nhân", "Sự tưởng tượng"], 0, "Dễ", "Khái niệm là viên gạch xây dựng nên tri thức khoa học."],
+                ["Phán đoán được hình thành bằng cách nào?", ["Liên kết các khái niệm với nhau để khẳng định hoặc phủ định một thuộc tính", "Tách rời các khái niệm", "Quan sát trực tiếp", "Ghi nhớ máy móc"], 0, "Trung bình", "Ví dụ: 'Mọi kim loại đều dẫn điện'."],
+                ["Suy luận là gì?", ["Liên kết các phán đoán để rút ra phán đoán mới (kết luận)", "Lặp lại câu hỏi", "Cảm nhận bằng mắt", "Đoán mò"], 0, "Trung bình", "Suy luận gồm diễn dịch và quy nạp."],
+                ["Chủ nghĩa duy lý (như Đêcáctơ) mắc sai lầm gì trong lý luận nhận thức?", ["Tuyệt đối hóa nhận thức lý tính, coi nhẹ kinh nghiệm cảm tính", "Chỉ tin vào giác quan", "Phủ nhận tư duy trừu tượng", "Không thừa nhận chân lý"], 0, "Trung bình", "Nhận thức phải kết hợp cả cảm tính và lý tính."],
+                ["Chủ nghĩa kinh nghiệm (như Bêcơn, Lốccơ) mắc hạn chế gì?", ["Tuyệt đối hóa kinh nghiệm cảm tính, coi nhẹ vai trò lý luận trừu tượng", "Phủ nhận giác quan", "Thần thánh hóa ý niệm", "Phủ nhận thực tiễn"], 0, "Trung bình", "Chỉ dừng ở kinh nghiệm dễ rơi vào chủ nghĩa kinh nghiệm hẹp hòi."],
+                ["Tiêu chuẩn duy nhất để kiểm tra tính đúng đắn của chân lý là gì?", ["Thực tiễn", "Uy tín cá nhân", "Đa số tán thành", "Tính logic thuần túy"], 0, "Dễ", "Thực tiễn có tính hiện thực trực tiếp và phổ biến."],
+                ["Vì sao nói chân lý mang tính khách quan?", ["Vì nội dung của chân lý phản ánh đúng hiện thực khách quan, không lệ thuộc ý chí con người", "Vì ai thích thì coi là đúng", "Vì chân lý luôn thay đổi tùy hứng", "Vì chân lý do thần linh ban cho"], 0, "Dễ", "Tri thức đúng là tri thức phù hợp với đối tượng."],
+                ["Vì sao nói chân lý mang tính tương đối?", ["Vì tri thức của con người ở mỗi giai đoạn lịch sử luôn bị giới hạn, chưa đầy đủ hoàn toàn", "Vì chân lý không tồn tại", "Vì sự thật tùy thuộc góc nhìn cá nhân", "Vì khoa học luôn sai"], 0, "Trung bình", "Tổng hòa vô số chân lý tương đối tạo nên chân lý tuyệt đối."],
+                ["Tính cụ thể của chân lý có nghĩa là gì?", ["Không có chân lý trừu tượng, chân lý luôn gắn với điều kiện, thời gian, không gian xác định", "Chân lý đúng ở mọi lúc mọi nơi bất chấp hoàn cảnh", "Chân lý chỉ áp dụng cho một người", "Chân lý không cần điều kiện"], 0, "Trung bình", "Một kết luận đúng trong điều kiện này có thể sai trong điều kiện khác."],
+                ["Hoạt động nào là hình thức thực tiễn cao nhất thúc đẩy tiến bộ khoa học hiện đại?", ["Thực nghiệm khoa học", "Sinh hoạt văn nghệ", "Giao tiếp thông thường", "Thể thao giải trí"], 0, "Trung bình", "Thực nghiệm khoa học tạo ra điều kiện nhân tạo để kiểm chứng giả thuyết."],
+                ["Hoạt động bầu cử, lập pháp, cải cách hành chính thuộc hình thức thực tiễn nào?", ["Hoạt động chính trị - xã hội", "Sản xuất vật chất", "Thực nghiệm khoa học", "Tư duy trừu tượng"], 0, "Dễ", "Nhằm cải tạo các quan hệ xã hội."],
+                ["Vai trò 'mục đích của nhận thức' trong thực tiễn có nghĩa là gì?", ["Nhận thức không chỉ để biết mà nhằm phục vụ, chỉ đạo hoạt động cải tạo thế giới", "Học để thi cho xong", "Nghiên cứu chỉ để giải trí", "Tách rời lý luận khỏi cuộc sống"], 0, "Dễ", "Mọi tri thức cuối cùng đều quay về phục vụ thực tiễn."],
+                ["Thế nào là bệnh ngụy biện?", ["Cố ý đánh tráo các mối liên hệ cơ bản với thứ yếu, bản chất với hiện tượng", "Xem xét sự vật toàn diện", "Phân tích đúng nguyên nhân", "Tôn trọng sự thật"], 0, "Trung bình", "Ngụy biện bóp méo logic để phục vụ ý đồ sai trái."],
+                ["Thế nào là thuyết chiết trung?", ["Kết hợp một cách máy móc, tùy tiện các yếu tố đối lập không có nguyên tắc", "Phép biện chứng duy vật", "Quan điểm lịch sử cụ thể", "Phân tích khoa học"], 0, "Khó", "Chiết trung không tìm ra mâu thuẫn chính mà lắp ghép tạp nham."],
+                ["Khi giải quyết mâu thuẫn, chúng ta cần làm gì?", ["Phát hiện và giải quyết mâu thuẫn thông qua đấu tranh chứ không điều hòa vô nguyên tắc", "Che giấu mâu thuẫn", "Trì hoãn vô thời hạn", "Tạo ra mâu thuẫn giả"], 0, "Dễ", "Đấu tranh giải quyết mâu thuẫn giúp sự vật tiến lên."],
+                ["Câu tục ngữ 'Có công mài sắt, có ngày nên kim' minh họa quy luật nào?", ["Quy luật lượng - chất", "Quy luật mâu thuẫn", "Quy luật phủ định của phủ định", "Phạm trù ngẫu nhiên"], 0, "Dễ", "Kiên trì tích lũy lượng sẽ tạo ra chất mới."],
+                ["Câu 'Thất bại là mẹ thành công' gần với tinh thần nào của phép biện chứng?", ["Sự chuyển hóa giữa các mặt đối lập và phát triển qua phủ định", "Sự đứng im tuyệt đối", "Quan điểm siêu hình", "Thuyết bất khả tri"], 0, "Dễ", "Rút kinh nghiệm từ thất bại giúp tạo ra thành công."],
+                ["Phương pháp phân tích khác với tổng hợp ở điểm nào?", ["Phân tích chia nhỏ chỉnh thể thành các bộ phận; tổng hợp kết nối các bộ phận thành chỉnh thể", "Cả hai đều là một", "Phân tích chỉ dùng trong toán học", "Tổng hợp bỏ qua chi tiết"], 0, "Trung bình", "Hai phương pháp luôn bổ sung chặt chẽ cho nhau."],
+                ["Phương pháp quy nạp đi theo chiều nào?", ["Từ các cái riêng, trường hợp cụ thể đến cái chung, quy luật", "Từ cái chung đến cái riêng", "Không theo quy luật nào", "Chỉ dựa vào tưởng tượng"], 0, "Dễ", "Diễn dịch đi theo chiều ngược lại (từ cái chung đến cái riêng)."],
+                ["Lôgic biện chứng khác lôgic hình thức ở chỗ nào?", ["Lôgic biện chứng nghiên cứu tư duy trong sự vận động, mâu thuẫn và phát triển", "Lôgic hình thức luôn sai", "Cả hai giống hệt nhau", "Lôgic biện chứng bỏ qua quy tắc đúng sai"], 0, "Khó", "Cả hai đều cần thiết cho tư duy khoa học."],
+                ["Trong phép biện chứng duy vật, quy luật nào được coi là 'hạt nhân'?", ["Quy luật thống nhất và đấu tranh các mặt đối lập", "Quy luật lượng - chất", "Quy luật phủ định của phủ định", "Quy luật cạnh tranh"], 0, "Dễ", "V.I. Lênin khẳng định quy luật mâu thuẫn là hạt nhân của phép biện chứng."],
+                ["Tại sao nói nguyên lý về mối liên hệ phổ biến và sự phát triển thống nhất chặt chẽ với nhau?", ["Vì nhờ có mối liên hệ, tương tác mà sự vật mới vận động và phát triển", "Vì cả hai tách rời nhau", "Vì sự vật cô lập vẫn phát triển mạnh", "Không có lý do gì"], 0, "Trung bình", "Sự phát triển luôn diễn ra trong mạng lưới các mối liên hệ."],
+                ["Trong học tập đại học, việc chuyển từ học thuộc lòng sang tư duy phản biện là biểu hiện của điều gì?", ["Bước nhảy về chất trong phương pháp nhận thức", "Thay đổi số lượng thuần túy", "Phủ định siêu hình", "Bảo thủ trì trệ"], 0, "Dễ", "Sự thay đổi căn bản về phương thức tiếp thu tri thức."],
+                ["Nhận định 'Mọi sự vật đều tồn tại trong mối liên hệ với cái khác' phản đối quan điểm nào?", ["Quan điểm cô lập, siêu hình", "Quan điểm toàn diện", "Quan điểm lịch sử", "Quan điểm biện chứng"], 0, "Dễ", "Siêu hình nhìn sự vật tách rời nhau."],
+                ["Quan điểm lịch sử - cụ thể đòi hỏi điều gì khi xem xét một sự kiện?", ["Phải đặt sự kiện vào đúng thời điểm, không gian và điều kiện cụ thể nó sinh ra", "Đánh giá bằng tiêu chuẩn hiện tại áp đặt cho quá khứ", "Bỏ qua hoàn cảnh", "Chỉ nhìn bề ngoài"], 0, "Dễ", "Đây là yêu cầu cốt lõi tránh bệnh giáo điều."],
+                ["Trong quá trình nhận thức, vai trò của giả thuyết khoa học là gì?", ["Định hướng quá trình nghiên cứu và thực nghiệm tìm chân lý", "Là chân lý tuyệt đối ngay lập tức", "Không có giá trị khoa học", "Là sự mê tín"], 0, "Trung bình", "Giả thuyết phải được kiểm chứng bằng thực tiễn."],
+                ["Tại sao lý luận nếu không gắn với thực tiễn sẽ trở thành lý luận suông?", ["Vì thiếu môi trường kiểm nghiệm và ứng dụng cụ thể", "Vì lý luận luôn sai", "Vì thực tiễn không cần lý luận", "Vì lý luận quá đơn giản"], 0, "Dễ", "Thực tiễn không có lý luận hướng dẫn là thực tiễn mù quáng."],
+                ["Tính khách quan của sự phát triển thể hiện ở chỗ nào?", ["Phát triển là quá trình tự thân, bắt nguồn từ mâu thuẫn nội tại không phụ thuộc ý muốn chủ quan", "Con người muốn phát triển thì mới có phát triển", "Thần linh sắp đặt sự phát triển", "Chỉ xã hội mới phát triển"], 0, "Trung bình", "Cả tự nhiên, xã hội và tư duy đều tự thân phát triển."],
+                ["Sự ra đời của cái mới có luôn dễ dàng không?", ["Không, nó trải qua đấu tranh gian khổ để chiến thắng cái cũ lỗi thời", "Luôn dễ dàng ngay lập tức", "Cái mới không bao giờ thắng", "Không cần đấu tranh"], 0, "Dễ", "Cần ủng hộ và tạo điều kiện cho cái mới tiến bộ."],
+                ["Câu nói 'Không ai tắm hai lần trên một dòng sông' của Hêraclít nhấn mạnh điều gì?", ["Sự vận động và biến đổi không ngừng của vạn vật", "Sự đứng yên tuyệt đối", "Tính bất biến của nước", "Thế giới là ảo giác"], 0, "Dễ", "Đây là tư tưởng biện chứng chất phác nổi tiếng cổ đại."],
+                ["Cái mới trong quy luật phủ định của phủ định có quan hệ thế nào với cái cũ?", ["Kế thừa những yếu tố hợp lý và cải tạo cho phù hợp với trình độ cao hơn", "Sao chép y nguyên cái cũ", "Phá hủy không chừa thứ gì", "Không liên quan gì"], 0, "Dễ", "Kế thừa biện chứng là động lực tiết kiệm cho sự phát triển."],
+                ["Đâu là ví dụ về bước nhảy dần dần?", ["Quá trình vượn chuyển hóa thành người qua hàng triệu năm", "Vụ nổ bom hạt nhân", "Nước sôi ở 100 độ C", "Chớp giật trên bầu trời"], 0, "Trung bình", "Bước nhảy dần dần diễn ra bằng cách tích lũy yếu tố chất mới từng bước."],
+                ["Đâu là ví dụ về bước nhảy đột biến?", ["Phản ứng nổ hóa học xảy ra trong tích tắc", "Quá trình học đại học 4 năm", "Quá trình lớn lên của cây cổ thụ", "Tiến hóa sinh học"], 0, "Dễ", "Bước nhảy đột biến thay đổi chất rất nhanh chóng."],
+                ["Khả năng tất nhiên là gì?", ["Khả năng chắc chắn sẽ xảy ra do bản chất quy luật bên trong quy định", "Khả năng do yếu tố bên ngoài ngẫu nhiên", "Khả năng không thể xảy ra", "Điều tưởng tượng"], 0, "Khó", "Phân biệt với khả năng ngẫu nhiên."],
+                ["Vì sao nhận thức không thể dừng lại ở một điểm cuối cùng?", ["Vì thế giới vật chất vô tận và thực tiễn luôn vận động phát triển", "Vì con người lười suy nghĩ", "Vì chân lý không có thật", "Vì khoa học bế tắc"], 0, "Dễ", "Nhận thức là quá trình vô tận tiến gần tới chân lý tuyệt đối."],
+                ["Tính lặp lại trong đường xoáy ốc thể hiện điều gì?", ["Sự kế thừa những nét cơ bản của giai đoạn trước ở tầm cao mới", "Sự đi thụt lùi", "Sự đứng im", "Sự bế tắc"], 0, "Trung bình", "Nó không phải là vòng tròn khép kín."],
+                ["Khái niệm 'phạm trù triết học' khác khái niệm khoa học chuyên ngành ở điểm nào?", ["Có tính khái quát rộng nhất, áp dụng cho mọi lĩnh vực tự nhiên, xã hội và tư duy", "Hẹp hơn khái niệm khoa học", "Chỉ dùng trong vật lý", "Không có ứng dụng"], 0, "Trung bình", "Ví dụ: phạm trù vật chất, nguyên nhân, kết quả."],
+                ["Tại sao không nên đồng nhất nguyên nhân với nguyên cớ?", ["Nguyên cớ chỉ là cái cớ bên ngoài che giấu nguyên nhân thực sự", "Cả hai là một", "Nguyên cớ quan trọng hơn nguyên nhân", "Nguyên nhân là giả tạo"], 0, "Trung bình", "Ví dụ: sự kiện Vịnh Bắc Bộ chỉ là nguyên cớ để Mỹ mở rộng chiến tranh."],
+                ["Hậu quả là gì?", ["Kết quả gây ra tác động tiêu cực, xấu", "Mọi kết quả nói chung", "Nguyên nhân bên trong", "Điều kiện phụ"], 0, "Dễ", "Phân biệt kết quả (trung tính) và hậu quả (tiêu cực)."],
+                ["Cặp phạm trù nào giúp ta nhìn thấu bản chất kinh tế đằng sau các biến động giá cả thị trường?", ["Bản chất và hiện tượng", "Cái chung và cái riêng", "Độ và điểm nút", "Tất nhiên và ngẫu nhiên"], 0, "Trung bình", "Giá cả là hiện tượng xoay quanh giá trị (bản chất)."],
+                ["Khi doanh nghiệp tái cơ cấu mô hình quản lý cho phù hợp với quy mô mở rộng là vận dụng cặp phạm trù nào?", ["Nội dung và hình thức", "Nguyên nhân và kết quả", "Cảm giác và tri giác", "Chủ quan và khách quan"], 0, "Trung bình", "Hình thức (bộ máy quản lý) phải phù hợp với nội dung (quy mô hoạt động)."],
+                ["Quan hệ giữa lý luận và thực tiễn đòi hỏi phải khắc phục hai bệnh nào?", ["Bệnh giáo điều và bệnh kinh nghiệm chủ nghĩa", "Bệnh duy tâm và bệnh vô thần", "Bệnh lười biếng và bệnh nóng vội", "Bệnh tham lam và ích kỷ"], 0, "Trung bình", "Giáo điều coi nhẹ thực tiễn, kinh nghiệm coi nhẹ lý luận."],
+                ["Nhận định 'Thực tiễn cao hơn nhận thức (lý luận) vì nó không những có ưu điểm của tính phổ biến mà còn có ưu điểm của tính hiện thực trực tiếp' là của ai?", ["V.I. Lênin", "C. Mác", "G.W.F. Hêghen", "I. Cantơ"], 0, "Khó", "Lênin nêu trong tác phẩm Bút ký triết học."],
+                ["Trình độ nào của nhận thức phản ánh trực tiếp sự vật bằng hình ảnh sinh động?", ["Nhận thức cảm tính", "Nhận thức lý tính", "Trừu tượng hóa", "Suy luận logic"], 0, "Dễ", "Gồm cảm giác, tri giác, biểu tượng."],
+                ["Nếu không có nhận thức cảm tính thì nhận thức lý tính sẽ thế nào?", ["Không có chất liệu thực tế, rơi vào trừu tượng suông", "Vẫn phát triển hoàn hảo", "Chính xác hơn", "Không bị ảnh hưởng"], 0, "Dễ", "Cảm tính là cơ sở cung cấp tài liệu cho lý tính."],
+                ["Nếu chỉ dừng ở nhận thức cảm tính thì con người gặp hạn chế gì?", ["Không nắm được bản chất và quy luật bên trong của sự vật", "Biết hết mọi thứ", "Sáng tạo hơn", "Chính xác tuyệt đối"], 0, "Dễ", "Cảm tính chỉ dừng ở vẻ bề ngoài."],
+                ["Tính phổ biến của mối liên hệ có nghĩa là gì?", ["Mối liên hệ diễn ra ở mọi lĩnh vực: tự nhiên, xã hội và tư duy", "Chỉ có trong tự nhiên", "Chỉ có trong gia đình", "Chỉ có ở con người"], 0, "Dễ", "Không có sự vật nào hoàn toàn cô lập."],
+                ["Vai trò của 'điều kiện' trong mối quan hệ nhân quả là gì?", ["Là yếu tố cần thiết để nguyên nhân chuyển hóa thành kết quả", "Tự nó sinh ra kết quả", "Không liên quan gì", "Luôn cản trở kết quả"], 0, "Trung bình", "Ví dụ: hạt giống (nguyên nhân) cần đất, nước, ánh sáng (điều kiện) để nảy mầm."],
+                ["Một nguyên nhân trong những điều kiện khác nhau có thể sinh ra nhiều kết quả khác nhau không?", ["Có", "Không", "Chỉ có một kết quả duy nhất", "Ngẫu nhiên hoàn toàn"], 0, "Dễ", "Mối quan hệ nhân quả mang tính phức tạp và đa chiều."],
+                ["Kết quả có thể tác động ngược trở lại nguyên nhân đã sinh ra nó không?", ["Có, theo chiều tích cực hoặc tiêu cực", "Không bao giờ", "Chỉ khi con người muốn", "Chỉ trong toán học"], 0, "Trung bình", "Ví dụ: ô nhiễm môi trường (kết quả) lại tác động ngược làm giảm sức khỏe con người (nguyên nhân)."],
+                ["Câu nói 'Gần mực thì đen, gần đèn thì rạng' phản ánh nội dung triết học nào?", ["Tác động của mối liên hệ, môi trường đến sự vật", "Quy luật lượng - chất", "Tính độc lập của ý thức", "Phủ định biện chứng"], 0, "Dễ", "Môi trường là điều kiện quan trọng ảnh hưởng đến sự phát triển."],
+                ["Khả năng thực tế khác khả năng hình thức ở điểm nào?", ["Khả năng thực tế có cơ sở vững chắc trong hiện thực đang tồn tại", "Khả năng hình thức luôn xảy ra", "Cả hai giống nhau", "Khả năng thực tế là ảo tưởng"], 0, "Trung bình", "Cần đầu tư vào các khả năng thực tế."],
+                ["Tại sao sự vật có nhiều chất khác nhau?", ["Vì sự vật có nhiều thuộc tính và nhiều mối liên hệ với các sự vật khác", "Vì mỗi người gọi một tên khác", "Vì chất luôn thay đổi tùy tiện", "Không có lý do"], 0, "Trung bình", "Một chất được xác định khi xét trong một mối quan hệ cụ thể."],
+                ["Thuộc tính cơ bản nhất để phân biệt sự vật này với sự vật khác là gì?", ["Thuộc tính chất", "Thuộc tính lượng", "Tên gọi", "Vị trí địa lý"], 0, "Dễ", "Mất thuộc tính cơ bản thì sự vật không còn là chính nó."],
+                ["Sự vật không có chất hay không có lượng tồn tại không?", ["Không, mọi sự vật đều là thể thống nhất giữa chất và lượng", "Có, có vật chỉ có chất", "Có, có vật chỉ có lượng", "Tùy trường hợp"], 0, "Dễ", "Chất và lượng là hai mặt không tách rời."],
+                ["Mâu thuẫn đối kháng trong xã hội là mâu thuẫn gì?", ["Mâu thuẫn giữa các giai cấp có lợi ích cơ bản đối lập không thể điều hòa", "Mâu thuẫn trong nội bộ nhân dân", "Bất đồng quan điểm học thuật", "Hiểu lầm cá nhân"], 0, "Trung bình", "Mâu thuẫn đối kháng thường giải quyết bằng cách mạng xã hội."],
+                ["Mâu thuẫn không đối kháng được giải quyết bằng cách nào?", ["Thương lượng, giáo dục, thuyết phục và cải tiến", "Chiến tranh hủy diệt", "Bạo lực cực đoan", "Bỏ mặc"], 0, "Dễ", "Dùng phương pháp hòa bình, xây dựng."],
+                ["Trong nhận thức, việc áp dụng sai lầm kinh nghiệm cũ vào hoàn cảnh mới đã thay đổi là biểu hiện của bệnh gì?", ["Bệnh kinh nghiệm chủ nghĩa", "Chân lý tuyệt đối", "Biện chứng sáng tạo", "Thực nghiệm khoa học"], 0, "Dễ", "Cần linh hoạt điều chỉnh theo thực tế mới."],
+                ["Triết học Mác - Lênin khẳng định nguồn gốc của tri thức nhân loại là từ đâu?", ["Từ hoạt động thực tiễn", "Từ bẩm sinh", "Từ thần linh mách bảo", "Từ sách vở thuần túy"], 0, "Dễ", "Thực tiễn là điểm xuất phát của mọi nhận thức."],
+                ["Tại sao không được xem nhẹ vai trò của lý luận?", ["Vì lý luận giúp soi đường, khái quát bản chất và dự báo hướng phát triển", "Vì lý luận dễ học", "Vì lý luận thay thế thực tiễn", "Không cần lý luận"], 0, "Dễ", "Thực tiễn không có lý luận là thực tiễn mù quáng."],
+                ["Phép biện chứng duy vật là công cụ đắc lực giúp sinh viên HUB phát triển kỹ năng gì?", ["Tư duy phản biện, phân tích đa chiều và giải quyết vấn đề toàn diện", "Chỉ học thuộc lòng", "Tránh né khó khăn", "Áp đặt chủ quan"], 0, "Dễ", "Đây là giá trị thực tiễn cao nhất của môn học."],
+                ["Đâu là tính chất của phép biện chứng duy vật?", ["Tính khoa học và tính cách mạng triệt để", "Tính thần bí và bảo thủ", "Tính giáo điều", "Tính ngẫu nhiên"], 0, "Dễ", "Phép biện chứng duy vật không chấp nhận bất kỳ sự bất biến vĩnh viễn nào."],
+                ["Nhận định 'Sự phát triển là cuộc đấu tranh giữa các mặt đối lập' là của ai?", ["V.I. Lênin", "Talét", "G. Béccli", "Anaximen"], 0, "Trung bình", "Khẳng định nguồn gốc nội tại của sự phát triển."]
             ];
 
-            const ch2 = [...ch2Core];
-            for (let i = ch2.length; i < 100; i++) {
-                const tpl = ch2Topics[i % ch2Topics.length];
-                const isQuote = i % 5 === 0;
-                ch2.push({
-                    q: `[Chuyên đề Phép biện chứng - Câu ${i + 1}] ${tpl.t}`,
-                    quote: isQuote ? `“Phép biện chứng duy vật là khoa học về những quy luật phổ biến của sự vận động và phát triển của tự nhiên, xã hội và tư duy.”` : undefined,
-                    options: tpl.o,
-                    correct: tpl.c,
-                    level: i % 3 === 0 ? "Dễ" : (i % 3 === 1 ? "Trung bình" : "Khó"),
-                    explanation: `${tpl.e} (Căn cứ: Hệ thống 2 nguyên lý, 6 cặp phạm trù, 3 quy luật Chương II).`
-                });
-            }
+            ch2Extra.forEach(x => ch2.push({ q: x[0], options: x[1], correct: x[2], level: x[3], explanation: x[4] }));
 
-            // CHƯƠNG III: CHỦ NGHĨA DUY VẬT LỊCH SỬ (100 câu)
-            const ch3Core = [
+            // CHƯƠNG III: CHỦ NGHĨA DUY VẬT LỊCH SỬ (100 câu độc lập)
+            const ch3 = [
                 {
                     q: "Cơ sở của sự tồn tại và phát triển của xã hội loài người là gì?",
                     options: ["Hoạt động nghệ thuật", "Sản xuất vật chất", "Hoạt động tôn giáo", "Sinh hoạt văn hóa"],
                     correct: 1, level: "Dễ",
-                    explanation: "Sản xuất vật chất là hoạt động đặc trưng của con người, tạo ra tư liệu sinh hoạt để duy trì và phát triển xã hội."
+                    explanation: "Sản xuất vật chất là hoạt động đặc trưng của con người, tạo ra tư liệu sinh hoạt để duy trì xã hội."
                 },
                 {
                     q: "Trong lực lượng sản xuất (LLSX), yếu tố nào giữ vai trò quyết định nhất?",
                     options: ["Người lao động", "Đối tượng lao động", "Tài nguyên thiên nhiên", "Nhà xưởng"],
                     correct: 0, level: "Dễ",
-                    explanation: "Người lao động là chủ thể sáng tạo và sử dụng công cụ lao động, quyết định năng suất và hiệu quả sản xuất."
+                    explanation: "Người lao động là chủ thể sáng tạo và sử dụng công cụ lao động, quyết định năng suất."
                 },
                 {
-                    q: "Trong tư liệu sản xuất, yếu tố nào là 'công cụ năng động nhất', là thước đo trình độ chinh phục tự nhiên của con người?",
+                    q: "Trong tư liệu sản xuất, yếu tố nào là 'công cụ năng động nhất', thước đo trình độ chinh phục tự nhiên?",
                     options: ["Đối tượng lao động", "Công cụ lao động", "Đất đai", "Nguyên liệu thô"],
                     correct: 1, level: "Trung bình",
-                    explanation: "Công cụ lao động luôn được cải tiến, phát triển và là tiêu chí phân biệt các thời đại kinh tế khác nhau."
+                    explanation: "Công cụ lao động luôn được cải tiến và là tiêu chí phân biệt các thời đại kinh tế."
                 },
                 {
                     q: "Quan hệ sản xuất (QHSX) bao gồm ba mặt cơ bản nào?",
@@ -680,71 +891,144 @@
                     explanation: "Trong 3 mặt của QHSX, quan hệ sở hữu về tư liệu sản xuất giữ vai trò quyết định nhất."
                 },
                 {
-                    q: "Quy luật cơ bản nhất, phổ biến nhất chi phối sự vận động và phát triển của lịch sử nhân loại là gì?",
+                    q: "Quy luật cơ bản nhất chi phối sự vận động và phát triển của lịch sử nhân loại là gì?",
                     options: ["Quy luật QHSX phù hợp với trình độ phát triển của LLSX", "Quy luật cung cầu", "Quy luật giá trị thặng dư", "Quy luật bảo toàn năng lượng"],
                     correct: 0, level: "Dễ",
-                    explanation: "LLSX quyết định QHSX, còn QHSX tác động trở lại LLSX (thúc đẩy nếu phù hợp, kìm hãm nếu lỗi thời)."
+                    explanation: "LLSX quyết định QHSX, còn QHSX tác động trở lại LLSX."
                 },
                 {
                     q: "Trong triết học Mác - Lênin, 'Cơ sở hạ tầng' (CSHT) là gì?",
                     options: ["Đường sá, cầu cống, điện nước", "Toàn bộ những quan hệ sản xuất hợp thành cơ cấu kinh tế của một xã hội nhất định", "Các tòa nhà chính phủ", "Hệ thống công nghệ thông tin"],
                     correct: 1, level: "Trung bình",
-                    explanation: "CSHT là khái niệm kinh tế - triết học chỉ tổng thể các QHSX (thống trị, tàn dư, mầm mống) của một xã hội."
+                    explanation: "CSHT là khái niệm chỉ tổng thể các QHSX (thống trị, tàn dư, mầm mống) của một xã hội."
                 },
                 {
                     q: "Yếu tố nào thuộc 'Kiến trúc thượng tầng' (KTTT) có vai trò quyền lực và tác động mạnh mẽ nhất đến CSHT?",
                     options: ["Nhà nước", "Đạo đức", "Nghệ thuật", "Tôn giáo"],
                     correct: 0, level: "Dễ",
-                    explanation: "Nhà nước là công cụ quyền lực chính trị tập trung nhất trong KTTT, có khả năng bảo vệ và định hướng phát triển CSHT."
+                    explanation: "Nhà nước là công cụ quyền lực chính trị tập trung nhất trong KTTT."
                 },
                 {
                     q: "Tồn tại xã hội bao gồm ba yếu tố cơ bản nào?",
-                    options: ["Phương thức sản xuất vật chất, điều kiện tự nhiên - hoàn cảnh địa lý, dân số và mật độ dân số", "Kinh tế, chính trị, giáo dục", "Gia đình, nhà trường, xã hội", "Văn hóa, khoa học, pháp luật"],
+                    options: ["Phương thức sản xuất vật chất, điều kiện tự nhiên - địa lý, dân số và mật độ dân số", "Kinh tế, chính trị, giáo dục", "Gia đình, nhà trường, xã hội", "Văn hóa, khoa học, pháp luật"],
                     correct: 0, level: "Trung bình",
-                    explanation: "Trong 3 yếu tố của tồn tại xã hội, phương thức sản xuất vật chất là yếu tố cơ bản và quyết định nhất."
+                    explanation: "Trong 3 yếu tố, phương thức sản xuất vật chất là yếu tố cơ bản và quyết định nhất."
                 },
                 {
                     q: "Ý thức xã hội có đặc trưng nổi bật nào so với tồn tại xã hội?",
-                    options: ["Luôn thay đổi nhanh hơn tồn tại xã hội", "Có tính độc lập tương đối (thường lạc hậu hơn, có thể vượt trước, kế thừa, tác động qua lại và tác động trở lại tồn tại xã hội)", "Hoàn toàn phụ thuộc thụ động", "Tồn tại tách biệt vĩnh viễn"],
+                    options: ["Luôn thay đổi nhanh hơn tồn tại xã hội", "Có tính độc lập tương đối", "Hoàn toàn phụ thuộc thụ động", "Tồn tại tách biệt vĩnh viễn"],
                     correct: 1, level: "Trung bình",
-                    explanation: "5 tính độc lập tương đối của YTXH là nội dung trọng tâm trong Chương III."
+                    explanation: "Ý thức xã hội thường lạc hậu hơn, có thể vượt trước, kế thừa, tác động qua lại và tác động trở lại tồn tại xã hội."
                 },
                 {
                     q: "Theo C. Mác, bản chất con người là gì?",
                     quote: "“Trong tính hiện thực của nó, bản chất con người là tổng hòa những quan hệ xã hội.”",
                     options: ["Chỉ là sinh vật sinh học thuần túy", "Tổng hòa những quan hệ xã hội", "Do số phận tiền định", "Là sản phẩm cô lập của cá nhân"],
                     correct: 1, level: "Dễ",
-                    explanation: "Trong 'Luận cương về Phoiơbắc', C. Mác khẳng định bản chất con người được hình thành và biểu hiện thông qua tổng hòa các quan hệ xã hội."
+                    explanation: "Bản chất con người được hình thành và biểu hiện thông qua tổng hòa các quan hệ xã hội."
                 },
                 {
                     q: "Theo chủ nghĩa duy vật lịch sử, ai là người sáng tạo chân chính ra lịch sử?",
                     options: ["Các vĩ nhân đơn lẻ", "Quần chúng nhân dân", "Các bậc vua chúa", "Giới tăng lữ"],
                     correct: 1, level: "Dễ",
-                    explanation: "Quần chúng nhân dân là lực lượng sản xuất cơ bản, là động lực trực tiếp của các cuộc cách mạng xã hội và sáng tạo ra các giá trị văn hóa."
+                    explanation: "Quần chúng nhân dân là lực lượng sản xuất cơ bản và là động lực trực tiếp của lịch sử."
                 }
             ];
 
-            const ch3Topics = [
-                { t: "Hình thái kinh tế - xã hội bao gồm ba yếu tố cơ bản nào?", o: ["Lực lượng sản xuất, quan hệ sản xuất (CSHT) và kiến trúc thượng tầng", "Kinh tế, văn hóa, thể thao", "Dân số, địa lý, khí hậu", "Khoa học, kỹ thuật, công nghệ"], c: 0, l: "Dễ", e: "Hình thái KT-XH là một chỉnh thể thống nhất gồm LLSX, QHSX và KTTT." },
-                { t: "Nguyên nhân sâu xa của đấu tranh giai cấp trong lịch sử là gì?", o: ["Mâu thuẫn giữa lực lượng sản xuất mới với quan hệ sản xuất lỗi thời", "Sự tranh giành quyền lực cá nhân", "Khác biệt tôn giáo", "Khác biệt vùng miền"], c: 0, l: "Trung bình", e: "Đấu tranh giai cấp là biểu hiện về mặt xã hội của mâu thuẫn kinh tế giữa LLSX và QHSX." },
-                { t: "Hình thái ý thức xã hội nào phản ánh trực tiếp, tập trung nhất lợi ích kinh tế và chính trị của giai cấp?", o: ["Ý thức chính trị", "Ý thức thẩm mỹ", "Ý thức tôn giáo", "Ý thức đạo đức"], c: 0, l: "Trung bình", e: "Ý thức chính trị và ý thức pháp quyền phản ánh trực tiếp nhất cơ sở hạ tầng kinh tế." },
-                { t: "Trong CMCN 4.0, yếu tố nào đang dần trở thành lực lượng sản xuất trực tiếp?", o: ["Khoa học và công nghệ", "Sức lao động cơ bắp thuần túy", "Tài nguyên khoáng sản thô", "Diện tích đất nông nghiệp"], c: 0, l: "Dễ", e: "Tri thức khoa học - công nghệ kết tinh trong thiết bị, quy trình và năng lực người lao động trở thành LLSX trực tiếp." },
-                { t: "Vì sao ý thức xã hội thường lạc hậu hơn so với tồn tại xã hội?", o: ["Do sức ỳ của thói quen, truyền thống và sự phản ánh chậm hơn thực tế biến đổi", "Do con người không muốn tiến bộ", "Do giáo dục kém phát triển", "Do điều kiện tự nhiên"], c: 0, l: "Khó", e: "Ngoài ra còn do lợi ích của các giai cấp lỗi thời cố tình duy trì những tư tưởng cũ." }
+            // Bổ sung tiếp 89 câu độc lập Chương III (từ câu 12 đến 100)
+            const ch3Extra = [
+                ["Tư liệu sản xuất gồm hai bộ phận cơ bản nào?", ["Tư liệu lao động và đối tượng lao động", "Người lao động và nhà xưởng", "Tiền vốn và công nghệ", "Thị trường và sản phẩm"], 0, "Dễ", "Tư liệu lao động gồm công cụ lao động và phương tiện lao động khác."],
+                ["Mặt 'quan hệ sở hữu về tư liệu sản xuất' quyết định điều gì?", ["Quyết định hai mặt còn lại là tổ chức quản lý và phân phối sản phẩm", "Chỉ quyết định tiền lương", "Không ảnh hưởng đến sản xuất", "Chỉ mang tính hình thức"], 0, "Trung bình", "Ai nắm tư liệu sản xuất sẽ nắm quyền điều hành và phân phối."],
+                ["Khi QHSX không phù hợp (lạc hậu hơn hoặc vượt trước) trình độ LLSX thì điều gì xảy ra?", ["Kìm hãm sự phát triển của LLSX", "Thúc đẩy LLSX phát triển vượt bậc", "Không ảnh hưởng gì", "Xã hội đứng yên mãi mãi"], 0, "Dễ", "QHSX phải đồng bộ và phù hợp với trình độ thực tế của LLSX."],
+                ["Động lực thúc đẩy sự phát triển của các hình thái kinh tế - xã hội là gì?", ["Sự phát triển của lực lượng sản xuất", "Ý muốn chủ quan của vua chúa", "Thiên tai định kỳ", "Các cuộc tranh luận văn học"], 0, "Dễ", "LLSX là yếu tố năng động, thường xuyên biến đổi nhất."],
+                ["Trong CMCN 4.0, yếu tố nào đang trở thành lực lượng sản xuất trực tiếp?", ["Khoa học và công nghệ", "Sức lao động cơ bắp thuần túy", "Tài nguyên khoáng sản thô", "Diện tích đất nông nghiệp"], 0, "Dễ", "Tri thức khoa học kết tinh trong máy móc và năng lực con người."],
+                ["Cấu trúc của một hình thái kinh tế - xã hội gồm ba yếu tố cơ bản nào?", ["Lực lượng sản xuất, quan hệ sản xuất (CSHT) và kiến trúc thượng tầng", "Kinh tế, văn hóa, thể thao", "Dân số, địa lý, khí hậu", "Khoa học, kỹ thuật, công nghệ"], 0, "Dễ", "Đây là một chỉnh thể thống nhất hữu cơ."],
+                ["Sự phát triển của các hình thái KT-XH được C. Mác gọi là quá trình gì?", ["Quá trình lịch sử - tự nhiên", "Quá trình ngẫu nhiên", "Quá trình do thần linh sắp đặt", "Quá trình vòng tròn"], 0, "Dễ", "Nó tuân theo các quy luật khách quan."],
+                ["Việt Nam quá độ lên chủ nghĩa xã hội bỏ qua chế độ nào?", ["Chế độ tư bản chủ nghĩa", "Chế độ phong kiến", "Chế độ chiếm hữu nô lệ", "Chế độ cộng sản nguyên thủy"], 0, "Dễ", "Bỏ qua việc xác lập vị trí thống trị của QHSX và KTTT tư bản chủ nghĩa."],
+                ["Kiến trúc thượng tầng bao gồm hai bộ phận lớn nào?", ["Các hình thái ý thức xã hội và các thiết chế xã hội tương ứng", "Nhà máy và xí nghiệp", "Công cụ và đối tượng lao động", "Tài nguyên và dân số"], 0, "Trung bình", "Các thiết chế như nhà nước, đảng phái, tòa án, giáo hội..."],
+                ["Mối quan hệ biện chứng giữa CSHT và KTTT thể hiện như thế nào?", ["CSHT quyết định KTTT, KTTT có tính độc lập tương đối và tác động trở lại CSHT", "KTTT quyết định tuyệt đối CSHT", "Cả hai tách rời nhau", "KTTT không bao giờ thay đổi"], 0, "Dễ", "Kinh tế quyết định chính trị, chính trị tác động trở lại kinh tế."],
+                ["Trong xã hội có giai cấp, CSHT mang tính chất gì?", ["Mang tính đối kháng giai cấp", "Thuần nhất không có mâu thuẫn", "Không liên quan đến giai cấp", "Bất biến"], 0, "Trung bình", "QHSX thống trị đại diện cho giai cấp thống trị về kinh tế."],
+                ["Khi CSHT thay đổi căn bản thì KTTT sẽ biến đổi như thế nào?", ["Sớm hay muộn KTTT cũng biến đổi theo", "KTTT giữ nguyên vĩnh viễn", "KTTT biến mất hoàn toàn", "Không liên quan"], 0, "Dễ", "Một số yếu tố KTTT thay đổi nhanh (chính trị, pháp luật), một số chậm hơn (tôn giáo, nghệ thuật)."],
+                ["Nguyên nhân sâu xa hình thành giai cấp trong xã hội là gì?", ["Sự phát triển của LLSX dẫn đến xuất hiện chế độ tư hữu về tư liệu sản xuất", "Sự khác biệt về màu da", "Sự thông minh bẩm sinh", "Do chiến tranh đơn thuần"], 0, "Trung bình", "Trong xã hội cộng sản nguyên thủy chưa có tư hữu nên chưa có giai cấp."],
+                ["Định nghĩa kinh điển về giai cấp được V.I. Lênin nêu trong tác phẩm nào?", ["Sáng kiến vĩ đại", "Nhà nước và cách mạng", "Chủ nghĩa đế quốc", "Làm gì?"], 0, "Khó", "Lênin nêu định nghĩa giai cấp năm 1919."],
+                ["Tiêu chí quan trọng nhất để phân biệt các giai cấp khác nhau là gì?", ["Quan hệ của họ đối với tư liệu sản xuất", "Mức độ học vấn", "Số lượng con cái", "Tuổi tác"], 0, "Dễ", "Ai nắm giữ TLSX quyết định địa vị trong tổ chức lao động và phân phối."],
+                ["Đấu tranh giai cấp là động lực phát triển của xã hội nào?", ["Xã hội có giai cấp đối kháng", "Xã hội cộng sản nguyên thủy", "Xã hội không có mâu thuẫn", "Không có xã hội nào"], 0, "Dễ", "Đỉnh cao của đấu tranh giai cấp là cách mạng xã hội."],
+                ["Đấu tranh giai cấp của giai cấp vô sản trải qua ba hình thức cơ bản nào?", ["Đấu tranh kinh tế, đấu tranh chính trị, đấu tranh tư tưởng", "Đấu tranh văn nghệ, thể thao, du lịch", "Đấu tranh vũ trang đơn thuần", "Bãi công tự phát"], 0, "Trung bình", "Đấu tranh chính trị là hình thức cao nhất và quyết định nhất."],
+                ["Nguyên nhân sâu xa của cách mạng xã hội là gì?", ["Mâu thuẫn gay gắt giữa LLSX phát triển với QHSX lỗi thời", "Sự bất mãn cá nhân", "Biến đổi khí hậu", "Dịch bệnh"], 0, "Dễ", "Cách mạng xã hội giải quyết mâu thuẫn bằng việc lật đổ giai cấp lỗi thời."],
+                ["Vấn đề cơ bản của mọi cuộc cách mạng xã hội là gì?", ["Vấn đề chính quyền nhà nước", "Vấn đề văn hóa ẩm thực", "Vấn đề thể thao", "Vấn đề dân số"], 0, "Dễ", "Giành chính quyền về tay giai cấp tiến bộ."],
+                ["Nhà nước ra đời do nguyên nhân trực tiếp nào?", ["Mâu thuẫn giai cấp không thể điều hòa được", "Sự thỏa thuận hòa bình của mọi người", "Yêu cầu của tự nhiên", "Sự phát triển của nghệ thuật"], 0, "Dễ", "Nhà nước là sản phẩm của một xã hội đã phát triển đến giai đoạn nhất định."],
+                ["Bản chất của nhà nước là gì?", ["Là bộ máy quyền lực chính trị đặc biệt của giai cấp thống trị", "Là cơ quan trung lập hoàn toàn", "Là tổ chức từ thiện", "Là hội đoàn tôn giáo"], 0, "Dễ", "Nhà nước mang bản chất giai cấp sâu sắc."],
+                ["Chức năng thống trị chính trị của nhà nước nhằm mục đích gì?", ["Bảo vệ lợi ích và địa vị của giai cấp thống trị", "Chỉ xây dựng đường sá", "Chỉ phát triển nghệ thuật", "Loại bỏ pháp luật"], 0, "Dễ", "Bên cạnh đó nhà nước còn có chức năng xã hội (quản lý chung)."],
+                ["Đặc trưng cơ bản của nhà nước khác với tổ chức thị tộc là gì?", ["Quản lý dân cư theo lãnh thổ và có bộ máy cưỡng chế đặc biệt", "Quản lý theo huyết thống", "Không có thuế khóa", "Mọi người bình đẳng tuyệt đối"], 0, "Trung bình", "Nhà nước duy trì quyền lực công cộng đặc biệt."],
+                ["Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam mang bản chất của giai cấp nào?", ["Giai cấp công nhân, gắn bó chặt chẽ với nhân dân và dân tộc", "Giai cấp tư sản", "Giai cấp địa chủ", "Tầng lớp tăng lữ"], 0, "Dễ", "Của nhân dân, do nhân dân và vì nhân dân."],
+                ["Khái niệm 'dân tộc' hình thành phổ biến nhất gắn liền với phương thức sản xuất nào?", ["Tư bản chủ nghĩa", "Cộng sản nguyên thủy", "Chiếm hữu nô lệ", "Phong kiến phân tán"], 0, "Trung bình", "Kinh tế thị trường thống nhất phá vỡ tình trạng cát cứ phong kiến."],
+                ["Đặc trưng nào quan trọng nhất giúp gắn kết bền vững một cộng đồng dân tộc?", ["Chung một lãnh thổ, kinh tế, ngôn ngữ và bản sắc văn hóa", "Chỉ chung màu da", "Chỉ chung tôn giáo", "Chỉ chung nghề nghiệp"], 0, "Dễ", "Kinh tế chung là cơ sở bền vững nhất."],
+                ["Vì sao ý thức xã hội thường lạc hậu hơn tồn tại xã hội?", ["Do sức ỳ của thói quen, truyền thống và sự phản ánh chậm hơn thực tế biến đổi", "Do con người không muốn tiến bộ", "Do giáo dục kém", "Do khí hậu"], 0, "Trung bình", "Ngoài ra còn do giai cấp lỗi thời cố tình duy trì tư tưởng cũ."],
+                ["Biểu hiện nào chứng tỏ ý thức xã hội có khả năng vượt trước tồn tại xã hội?", ["Các tư tưởng khoa học tiên tiến dự báo đúng xu hướng phát triển tương lai", "Các hủ tục lạc hậu", "Tâm lý bảo thủ", "Thói quen cũ"], 0, "Trung bình", "Ví dụ: học thuyết Mác dự báo sự ra đời của chủ nghĩa xã hội."],
+                ["Tính kế thừa trong sự phát triển của ý thức xã hội thể hiện như thế nào?", ["Quan điểm, tư tưởng của thế hệ sau luôn kế thừa chọn lọc từ thế hệ trước", "Mỗi thế hệ xóa sạch văn hóa cũ", "Tư tưởng tự nhiên rơi từ trên trời xuống", "Không liên quan quá khứ"], 0, "Dễ", "Vì thế có những nước kinh tế kém hơn nhưng tư tưởng văn học vẫn có thể đạt đỉnh cao."],
+                ["Hình thái ý thức xã hội nào phản ánh trực tiếp và tập trung nhất lợi ích kinh tế của giai cấp?", ["Ý thức chính trị", "Ý thức thẩm mỹ", "Ý thức tôn giáo", "Ý thức đạo đức"], 0, "Trung bình", "Ý thức chính trị và pháp quyền gắn chặt nhất với CSHT."],
+                ["Ý thức pháp quyền là gì?", ["Toàn bộ tư tưởng, quan điểm về pháp luật, quyền và nghĩa vụ công dân", "Cảm xúc nghệ thuật", "Niềm tin siêu nhiên", "Phong tục ăn uống"], 0, "Dễ", "Pháp quyền có tính cưỡng chế nhà nước."],
+                ["Ý thức đạo đức điều chỉnh hành vi con người chủ yếu bằng công cụ nào?", ["Dư luận xã hội, lương tâm và truyền thống", "Nhà tù và cảnh sát", "Luật thuế", "Vũ khí"], 0, "Dễ", "Đạo đức mang tính tự giác cao."],
+                ["Ý thức thẩm mỹ phản ánh hiện thực thông qua phạm trù trung tâm nào?", ["Cái đẹp (mỹ cảm)", "Cái lợi", "Quyền lực", "Luật pháp"], 0, "Dễ", "Nghệ thuật là hình thái biểu hiện cao nhất của ý thức thẩm mỹ."],
+                ["Bản chất của tôn giáo theo C. Mác là sự phản ánh thế nào?", ["Sự phản ánh hư ảo vào trong đầu óc con người những lực lượng tự nhiên và xã hội thống trị họ", "Sự phản ánh khoa học chính xác", "Tri thức thực nghiệm", "Quy luật kinh tế"], 0, "Trung bình", "Tôn giáo có nguồn gốc tự nhiên, xã hội và nhận thức."],
+                ["Ý thức khoa học khác ý thức tôn giáo ở điểm căn bản nào?", ["Dựa trên kiểm chứng thực nghiệm và tư duy logic khách quan", "Dựa trên đức tin tuyệt đối không kiểm chứng", "Dựa vào thần quyền", "Cả hai giống nhau"], 0, "Dễ", "Khoa học luôn mở rộng biên giới tri thức nhân loại."],
+                ["Tâm lý xã hội là trình độ nào của ý thức xã hội?", ["Trình độ thấp, phản ánh trực tiếp, tự phát đời sống hàng ngày", "Trình độ lý luận cao nhất", "Hệ thống triết học", "Khoa học thực nghiệm"], 0, "Trung bình", "Hệ tư tưởng là trình độ cao, mang tính lý luận và tự giác."],
+                ["Mặt tự nhiên (sinh học) của con người bao gồm yếu tố nào?", ["Cơ thể sinh học, nhu cầu ăn, uống, ở, mặc, duy trì nòi giống", "Ngôn ngữ, đạo đức, pháp luật", "Lao động xã hội", "Tư duy khoa học"], 0, "Dễ", "Con người là một thực thể thống nhất sinh học - xã hội."],
+                ["Mặt xã hội đóng vai trò gì trong sự hình thành bản chất con người?", ["Là yếu tố quyết định tạo nên bản chất người khác biệt với động vật", "Không quan trọng", "Chỉ là phụ trợ", "Tách rời mặt sinh học"], 0, "Dễ", "Lao động và giao tiếp xã hội biến đổi con người."],
+                ["Hiện tượng 'tha hóa con người' theo C. Mác xảy ra gay gắt nhất trong điều kiện nào?", ["Khi người lao động bị biến thành phụ thuộc vào công cụ, tiền bạc và bị bóc lột", "Trong xã hội tương lai cộng sản chủ nghĩa", "Khi con người làm chủ hoàn toàn sản xuất", "Khi con người học tập"], 0, "Khó", "Mục tiêu của CNXH là giải phóng con người khỏi tha hóa."],
+                ["Chìa khóa để giải phóng con người triệt để theo triết học Mác là gì?", ["Xóa bỏ chế độ tư hữu bóc lột và phát triển cao lực lượng sản xuất", "Chờ đợi may mắn", "Tránh xa xã hội", "Từ bỏ lao động"], 0, "Trung bình", "Giải phóng xã hội là tiền đề để giải phóng từng cá nhân."],
+                ["Sự phát triển tự do của mỗi người là điều kiện cho sự phát triển tự do của tất cả mọi người là tư tưởng từ tác phẩm nào?", ["Tuyên ngôn của Đảng Cộng sản", "Tư bản", "Bút ký triết học", "Chống Đuyrinh"], 0, "Trung bình", "Đây là lý tưởng nhân văn cao cả của chủ nghĩa Mác."],
+                ["Mối quan hệ giữa cá nhân và xã hội là mối quan hệ gì?", ["Thống nhất biện chứng: cá nhân tạo nên xã hội, xã hội tạo điều kiện cho cá nhân phát triển", "Tách rời nhau hoàn toàn", "Cá nhân chống lại xã hội", "Xã hội xóa bỏ cá nhân"], 0, "Dễ", "Hài hòa lợi ích cá nhân và tập thể là động lực tiến bộ."],
+                ["Quần chúng nhân dân bao gồm những ai?", ["Những người lao động sản xuất ra của cải vật chất, tinh thần và các lực lượng tiến bộ thúc đẩy lịch sử", "Chỉ tầng lớp giàu có", "Chỉ quan chức nhà nước", "Chỉ giới nghệ sĩ"], 0, "Dễ", "Quần chúng là động lực cơ bản của mọi biến đổi xã hội."],
+                ["Vai trò của lãnh tụ (vĩ nhân) trong lịch sử là gì?", ["Phát hiện quy luật, định hướng, tập hợp và tổ chức quần chúng nhân dân hành động", "Tự một mình làm nên tất cả lịch sử", "Thay thế hoàn toàn quần chúng", "Không có vai trò gì"], 0, "Dễ", "Thời thế tạo anh hùng, anh hùng thúc đẩy thời thế."],
+                ["Bệnh 'sùng bái cá nhân' dẫn đến hậu quả gì?", ["Tuyệt đối hóa vai trò lãnh tụ, hạ thấp vai trò sáng tạo của quần chúng nhân dân", "Tăng cường dân chủ", "Thúc đẩy sáng tạo tập thể", "Phát triển kinh tế bền vững"], 0, "Dễ", "Cần kết hợp vai trò lãnh tụ với sức mạnh nhân dân."],
+                ["Dân số và mật độ dân số ảnh hưởng thế nào đến sự phát triển xã hội?", ["Là điều kiện cần thiết, ảnh hưởng tốc độ phát triển nhưng không phải yếu tố quyết định chế độ xã hội", "Quyết định hoàn toàn bản chất chế độ xã hội", "Không có ảnh hưởng gì", "Luôn kìm hãm xã hội"], 0, "Trung bình", "Cùng một dân số đông nhưng có thể ở các chế độ kinh tế khác nhau."],
+                ["Điều kiện tự nhiên, địa lý đóng vai trò gì?", ["Là môi trường sống, cung cấp tài nguyên, tạo thuận lợi hoặc khó khăn cho sản xuất", "Quyết định hoàn toàn lịch sử loài người", "Bất biến không bị tác động", "Thay thế lực lượng sản xuất"], 0, "Dễ", "Quan điểm 'địa lý quyết định luận' là sai lầm."],
+                ["Khủng hoảng môi trường hiện nay nhắc nhở con người điều gì?", ["Phải phát triển bền vững, tôn trọng quy luật tự nhiên khi khai thác tài nguyên", "Khai thác cạn kiệt để tăng trưởng nhanh", "Ngừng toàn bộ sản xuất", "Không cần quan tâm tự nhiên"], 0, "Dễ", "Con người là một bộ phận của tự nhiên."],
+                ["Tài sản lớn nhất của một quốc gia trong kỷ nguyên số là gì?", ["Nguồn nhân lực chất lượng cao (con người có tri thức, sáng tạo)", "Than đá thô", "Rừng nguyên sinh", "Diện tích đất hoang"], 0, "Dễ", "Phù hợp với lý luận về vai trò quyết định của người lao động trong LLSX."],
+                ["Vì sao phải xây dựng nền văn hóa tiên tiến, đậm đà bản sắc dân tộc?", ["Vì văn hóa là nền tảng tinh thần của xã hội, vừa là mục tiêu vừa là động lực phát triển", "Vì văn hóa chỉ để giải trí", "Vì kinh tế không quan trọng", "Để đóng cửa với thế giới"], 0, "Dễ", "Văn hóa thuộc ý thức xã hội có tác động ngược trở lại kinh tế."],
+                ["Mối quan hệ giữa tăng trưởng kinh tế và tiến bộ, công bằng xã hội ở Việt Nam là gì?", ["Kết hợp chặt chẽ trong từng bước đi và từng chính sách phát triển", "Tăng trưởng bằng mọi giá, công bằng để sau", "Chỉ lo công bằng không cần tăng trưởng", "Tách rời nhau"], 0, "Dễ", "Mục tiêu dân giàu, nước mạnh, dân chủ, công bằng, văn minh."],
+                ["Tại sao phải không ngừng hoàn thiện hệ thống pháp luật trong nền kinh tế thị trường định hướng XHCN?", ["Để KTTT (pháp luật) phù hợp và thúc đẩy CSHT (kinh tế thị trường) phát triển lành mạnh", "Để cản trở doanh nghiệp", "Chỉ làm cho đẹp", "Không có lý do"], 0, "Trung bình", "Vận dụng quy luật CSHT - KTTT."],
+                ["Phương thức sản xuất là gì?", ["Cách thức con người tiến hành sản xuất vật chất trong từng giai đoạn lịch sử", "Chỉ là kỹ thuật trồng trọt", "Chỉ là thương mại", "Hình thức giải trí"], 0, "Dễ", "Phương thức sản xuất là sự thống nhất giữa LLSX và QHSX."],
+                ["Lịch sử loài người đã trải qua bao nhiêu phương thức sản xuất nối tiếp nhau?", ["5 phương thức (Nguyên thủy, Nô lệ, Phong kiến, Tư bản, Cộng sản)", "2 phương thức", "10 phương thức", "Chỉ 1 phương thức"], 0, "Dễ", "Phản ánh tiến trình phát triển từ thấp đến cao."],
+                ["Nhân tố nào giúp chuyển từ sản xuất tự cung tự cấp sang sản xuất hàng hóa?", ["Phân công lao động xã hội và sự tách biệt về mặt kinh tế giữa các chủ thể", "Thời tiết thuận lợi", "Chiến tranh", "Du lịch"], 0, "Trung bình", "Thúc đẩy năng suất và trao đổi."],
+                ["Đâu là vai trò của sở hữu nhà nước trong nền kinh tế nhiều thành phần?", ["Giữ vai trò chủ đạo, điều tiết và ổn định vĩ mô", "Xóa bỏ mọi thành phần kinh tế tư nhân", "Chỉ làm từ thiện", "Không tham gia kinh tế"], 0, "Trung bình", "Đảm bảo định hướng XHCN."],
+                ["Tiến bộ xã hội được đo bằng tiêu chí tổng hợp nào?", ["Sự phát triển của LLSX, mức sống vật chất - tinh thần và mức độ giải phóng con người", "Chỉ số lượng vũ khí", "Chỉ diện tích lãnh thổ", "Chỉ dân số"], 0, "Dễ", "Phát triển phải lấy con người làm trung tâm."],
+                ["Con người Việt Nam trong thời kỳ hội nhập quốc tế cần rèn luyện phẩm chất gì?", ["Vừa giữ gìn bản sắc dân tộc vừa chủ động tiếp thu tinh hoa văn hóa và công nghệ nhân loại", "Khép kín bài ngoại", "Hòa tan mất bản sắc", "Thụ động chờ đợi"], 0, "Dễ", "Phù hợp quy luật kế thừa và phát triển."],
+                ["Tác phẩm 'Nguồn gốc của gia đình, của chế độ tư hữu và của nhà nước' là của ai?", ["Ph.Ăngghen", "C. Mác", "V.I. Lênin", "G.W.F. Hêghen"], 0, "Trung bình", "Tác phẩm kinh điển của CNDV lịch sử."],
+                ["Vai trò của 'người quản lý kinh tế' trong QHSX là gì?", ["Tổ chức, phân công và tối ưu hóa quá trình phối hợp lao động", "Chỉ hưởng lợi nhuận", "Không cần thiết", "Chỉ làm nhiệm vụ bảo vệ"], 0, "Dễ", "Thuộc mặt tổ chức quản lý sản xuất."],
+                ["Sự phân phối sản phẩm lao động công bằng mang lại tác dụng gì?", ["Tạo động lực mạnh mẽ thúc đẩy người lao động hăng say sáng tạo", "Gây trì trệ", "Làm giảm năng suất", "Không ảnh hưởng"], 0, "Dễ", "Phân phối hợp lý thúc đẩy LLSX."],
+                ["Khi QHSX mang tính bình quân cào bằng, nó ảnh hưởng thế nào đến LLSX?", ["Triệt tiêu động lực thi đua và kìm hãm sản xuất", "Thúc đẩy sáng tạo tối đa", "Không tác động", "Tạo ra nhiều nhân tài"], 0, "Dễ", "Phân phối phải gắn với kết quả lao động."],
+                ["Chính sách khuyến khích kinh tế tư nhân tại Việt Nam thể hiện sự vận dụng quy luật nào?", ["QHSX phù hợp với trình độ phát triển của LLSX", "Quy luật mâu thuẫn đối kháng", "Tư duy siêu hình", "Phủ định siêu hình"], 0, "Trung bình", "Giải phóng mọi tiềm năng sản xuất của xã hội."],
+                ["Tại sao trong xã hội có giai cấp không thể có nền văn hóa chung phi giai cấp hoàn toàn?", ["Vì văn hóa chịu sự chi phối của lợi ích và hệ tư tưởng giai cấp thống trị", "Vì người nghèo không có văn hóa", "Vì nghệ thuật tách rời xã hội", "Không có lý do"], 0, "Khó", "Tuy nhiên văn hóa vẫn mang tính nhân loại và tính dân tộc."],
+                ["Ý thức dân tộc thể hiện rõ nhất khi nào?", ["Khi chủ quyền, độc lập và lợi ích quốc gia bị đe dọa hoặc cần đoàn kết xây dựng đất nước", "Trong sinh hoạt cá nhân nhỏ lẻ", "Chỉ trong thể thao", "Không bao giờ"], 0, "Dễ", "Tinh thần yêu nước là truyền thống quý báu của Việt Nam."],
+                ["Phong trào đổi mới sáng tạo khởi nghiệp ở sinh viên góp phần trực tiếp phát triển yếu tố nào?", ["Lực lượng sản xuất và đội ngũ lao động chất lượng cao", "Chế độ phong kiến", "Tàn dư lạc hậu", "Tâm lý bảo thủ"], 0, "Dễ", "Thích ứng với nền kinh tế tri thức."],
+                ["Hội nhập kinh tế quốc tế tác động như thế nào đến ý thức xã hội?", ["Mở rộng giao lưu, tiếp thu tri thức mới đồng thời đòi hỏi đề kháng với văn hóa độc hại", "Làm mất sạch văn hóa ngay lập tức", "Không ảnh hưởng gì", "Chỉ mang lại điều xấu"], 0, "Dễ", "Hội nhập nhưng không hòa tan."],
+                ["Đặc trưng 'pháp quyền' trong nhà nước hiện đại đòi hỏi điều gì?", ["Mọi tổ chức và công dân đều sống và làm việc theo Hiến pháp và pháp luật", "Chỉ người dân phải tuân luật", "Quyền lực tuyệt đối thuộc một cá nhân", "Không cần tòa án"], 0, "Dễ", "Thượng tôn pháp luật."],
+                ["Sự tham gia phản biện xã hội của nhân dân góp phần gì cho KTTT?", ["Nâng cao tính minh bạch, dân chủ và hoàn thiện chính sách nhà nước", "Gây rối loạn xã hội", "Cản trở quản lý", "Không có tác dụng"], 0, "Dễ", "Phát huy quyền làm chủ của nhân dân."],
+                ["Sự phát triển của mạng xã hội làm thay đổi yếu tố nào trong tồn tại và ý thức xã hội?", ["Cách thức giao tiếp, truyền thông tin và hình thành dư luận xã hội", "Không thay đổi gì", "Thay thế hoàn toàn nhu cầu ăn uống", "Xóa bỏ mọi quốc gia"], 0, "Dễ", "Tạo ra cả cơ hội tri thức và thách thức tin giả."],
+                ["Vì sao phải chống tham nhũng, lãng phí trong bộ máy nhà nước?", ["Để bảo vệ CSHT, giữ vững niềm tin của nhân dân và sự trong sạch của KTTT", "Chỉ là thủ tục hành chính", "Không ảnh hưởng kinh tế", "Vì lý do cá nhân"], 0, "Dễ", "Tham nhũng làm suy yếu năng lực lãnh đạo và thất thoát nguồn lực quốc gia."],
+                ["Tính lịch sử của con người có nghĩa là gì?", ["Con người ở mỗi thời đại có những đặc điểm, nhu cầu và giới hạn phát triển riêng", "Con người bất biến từ thời đồ đá", "Con người không có quá khứ", "Không liên quan xã hội"], 0, "Dễ", "Cần đánh giá con người trong bối cảnh lịch sử cụ thể."],
+                ["Nhân tố quyết định giúp con người tự hoàn thiện bản thân là gì?", ["Sự tự giác học tập, rèn luyện trong hoạt động thực tiễn xã hội", "Hoàn toàn do gen di truyền", "Chỉ do may mắn", "Thụ động chờ người khác giúp"], 0, "Dễ", "Giáo dục kết hợp tự giáo dục."],
+                ["Gia đình được coi là gì trong xã hội?", ["Tế bào cơ bản của xã hội", "Cơ quan hành chính nhà nước", "Tổ chức kinh doanh thuần túy", "Đảng phái chính trị"], 0, "Dễ", "Gia đình tái sản xuất ra chính bản thân con người."],
+                ["Đạo đức nghề nghiệp của sinh viên ngành ngân hàng - tài chính thuộc hình thái ý thức xã hội nào?", ["Ý thức đạo đức (kết hợp ý thức pháp quyền)", "Ý thức tôn giáo", "Ý thức thẩm mỹ", "Tâm lý tự phát"], 0, "Dễ", "Trung thực, minh bạch, trách nhiệm là chuẩn mực hàng đầu."],
+                ["Năng suất lao động xã hội là yếu tố quyết định thắng lợi của cái gì?", ["Chế độ xã hội mới đối với chế độ xã hội cũ", "Một trò chơi", "Một cuộc tranh luận", "Một bài hát"], 0, "Trung bình", "V.I. Lênin khẳng định năng suất lao động là cái quan trọng nhất."],
+                ["Tại sao phải liên minh công nhân - nông dân - trí thức ở Việt Nam?", ["Là nền tảng vững chắc của khối đại đoàn kết toàn dân tộc", "Chỉ là khẩu hiệu", "Không cần trí thức", "Chỉ cần công nhân"], 0, "Dễ", "Trí thức ngày càng giữ vai trò then chốt trong thời đại số."],
+                ["Đâu là thách thức lớn nhất đối với lực lượng lao động trẻ khi AI phát triển?", ["Nguy cơ mất việc làm lặp lại và đòi hỏi phải nâng cao kỹ năng số, tư duy sáng tạo", "Không còn phải học gì", "AI thay thế toàn bộ tình cảm gia đình", "Không có thách thức nào"], 0, "Dễ", "Phát huy thế mạnh con người mà máy móc không có."],
+                ["Mục tiêu của kinh tế tuần hoàn và kinh tế xanh là gì?", ["Kết hợp phát triển kinh tế với bảo vệ môi trường bền vững", "Khai thác cạn kiệt tài nguyên", "Tăng xả thải", "Giảm năng suất"], 0, "Dễ", "Thể hiện nhận thức đúng đắn về quan hệ tự nhiên - xã hội."],
+                ["Văn minh vật chất và văn minh tinh thần có quan hệ thế nào?", ["Thống nhất, bổ sung và thúc đẩy lẫn nhau", "Đối lập triệt tiêu nhau", "Không liên quan", "Chỉ cần vật chất"], 0, "Dễ", "Xã hội giàu có cần đi đôi với nhân văn."],
+                ["Triết lý 'Lấy dân làm gốc' ở Việt Nam phù hợp nhất với nguyên lý nào của CNDV lịch sử?", ["Quần chúng nhân dân là người sáng tạo chân chính ra lịch sử", "Thuyết anh hùng tạo thời thế", "Thuyết địa lý quyết định", "Thuyết định mệnh"], 0, "Dễ", "Sức mạnh vĩ đại nhất nằm trong lòng dân."],
+                ["Kỹ năng làm việc nhóm phản ánh mặt nào trong quan hệ sản xuất?", ["Quan hệ tổ chức quản lý và hợp tác trong lao động", "Quan hệ sở hữu đất đai", "Quan hệ tôn giáo", "Quan hệ huyết thống"], 0, "Dễ", "Phân công phối hợp hợp lý tăng hiệu suất chung."],
+                ["Đổi mới tư duy quản trị đại học theo hướng tự chủ là vận dụng mối quan hệ nào?", ["Thay đổi cơ chế tổ chức quản lý (hình thức, QHSX) để giải phóng năng lực sáng tạo (LLSX)", "Phủ định giáo dục", "Giảm chất lượng", "Không liên quan triết học"], 0, "Trung bình", "Gắn lý luận triết học với thực tiễn giáo dục."],
+                ["Bản chất của công cuộc Đổi mới năm 1986 ở Việt Nam về mặt triết học là gì?", ["Tôn trọng quy luật khách quan, điều chỉnh QHSX và KTTT phù hợp thực tiễn LLSX đất nước", "Sao chép máy móc mô hình khác", "Từ bỏ mục tiêu XHCN", "Quay về bao cấp"], 0, "Trung bình", "Bước ngoặt vĩ đại mang lại thành tựu lịch sử."],
+                ["Chuyển đổi số quốc gia tác động mạnh mẽ nhất đến ba trụ cột nào?", ["Chính phủ số (KTTT), Kinh tế số (LLSX/QHSX) và Xã hội số (YTXH)", "Chỉ nông nghiệp", "Chỉ giao thông", "Chỉ du lịch"], 0, "Dễ", "Tác động đồng bộ toàn diện."],
+                ["Sức mạnh mềm của một quốc gia nằm chủ yếu ở đâu?", ["Giá trị văn hóa, tri thức, khoa học và uy tín chính trị", "Số lượng vũ khí hạt nhân", "Diện tích rừng", "Lượng dầu mỏ"], 0, "Dễ", "Thuộc sức mạnh của ý thức xã hội và kiến trúc thượng tầng."],
+                ["Tại sao phải học tập suốt đời trong xã hội hiện đại?", ["Vì LLSX và tri thức khoa học luôn vận động, phát triển nhanh chóng", "Vì bằng đại học không có giá trị", "Để giết thời gian", "Không cần thiết"], 0, "Dễ", "Tránh bị tụt hậu trước biến đổi thời đại."],
+                ["Trách nhiệm công dân toàn cầu gắn liền với điều gì?", ["Giải quyết các vấn đề chung như biến đổi khí hậu, hòa bình và phát triển bền vững", "Chỉ lo lợi ích hẹp hòi", "Bài ngoại", "Phá hủy môi trường"], 0, "Dễ", "Hướng tới tương lai nhân văn."],
+                ["Giá trị lớn nhất của Chủ nghĩa duy vật lịch sử đối với khoa học xã hội là gì?", ["Cung cấp chìa khóa khoa học để khám phá quy luật vận động khách quan của lịch sử loài người", "Thay thế toàn bộ sử học", "Dự đoán tương lai bằng bói toán", "Chỉ phân tích cổ đại"], 0, "Dễ", "Lần đầu tiên đưa chủ nghĩa duy vật vào giải thích lịch sử xã hội."]
             ];
 
-            const ch3 = [...ch3Core];
-            for (let i = ch3.length; i < 100; i++) {
-                const tpl = ch3Topics[i % ch3Topics.length];
-                const isQuote = i % 7 === 0;
-                ch3.push({
-                    q: `[Chuyên đề CNDV Lịch sử - Câu ${i + 1}] ${tpl.t}`,
-                    quote: isQuote ? `“Sự phát triển của các hình thái kinh tế - xã hội là một quá trình lịch sử - tự nhiên.” (C. Mác)` : undefined,
-                    options: tpl.o,
-                    correct: tpl.c,
-                    level: i % 3 === 0 ? "Dễ" : (i % 3 === 1 ? "Trung bình" : "Khó"),
-                    explanation: `${tpl.e} (Căn cứ: Chương III - Chủ nghĩa duy vật lịch sử).`
-                });
-            }
+            ch3Extra.forEach(x => ch3.push({ q: x[0], options: x[1], correct: x[2], level: x[3], explanation: x[4] }));
 
             return { ch1, ch2, ch3 };
         }
