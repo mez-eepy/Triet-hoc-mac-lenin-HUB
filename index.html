@@ -109,6 +109,9 @@
                 <button onclick="switchTab('ch3')" id="tab-ch3" class="nav-btn px-3 sm:px-4 py-2 rounded-lg text-xs sm:text-sm font-medium transition-all flex items-center gap-1.5 border border-transparent">
                     <i data-lucide="landmark" class="w-4 h-4"></i> Chương III (100)
                 </button>
+                <button onclick="switchTab('ch4')" id="tab-ch4" class="nav-btn px-3 sm:px-4 py-2 rounded-lg text-xs sm:text-sm font-medium transition-all flex items-center gap-1.5 border border-transparent">
+                    <i data-lucide="scale" class="w-4 h-4"></i> Chương IV (100)
+                </button>
                 <button onclick="switchTab('exam')" id="tab-exam" class="nav-btn px-3 sm:px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all flex items-center gap-1.5 border border-champagne/40 bg-champagne/10 text-champagne hover:bg-champagne hover:text-obsidian">
                     <i data-lucide="clock" class="w-4 h-4"></i> Phòng Thi Thử (5 Đề)
                 </button>
@@ -358,6 +361,11 @@
                 badge: "Chương III • 100 câu hỏi",
                 title: "Chủ nghĩa duy vật lịch sử",
                 desc: "LLSX & QHSX, CSHT & KTTT, Tồn tại xã hội & Ý thức xã hội, Hình thái KT-XH, Đấu tranh giai cấp & Con người."
+            },
+            ch4: {
+                badge: "Chương IV • 100 câu hỏi",
+                title: "Nhận định & Thực tiễn (Phân loại Phạm trù)",
+                desc: "Ngân hàng nhận định và tình huống thực tiễn tham khảo từ đề cương đại học: xác định phạm trù, nguyên lý, quy luật, hình thái ý thức xã hội và lập trường triết học."
             }
         };
 
@@ -579,9 +587,14 @@
                 },
                 {
                     q: "Tính sáng tạo của ý thức thể hiện rõ nhất ở điểm nào?",
-                    options: ["Khả năng tạo ra tri thức mới, mô hình hóa đối tượng trong tư duy", "Khả năng ghi nhớ thụ động", "Khả năng phản xạ không điều kiện", "Sự lặp lại nguyên xi cảm giác"],
-                    correct: 1, level: "Trung bình",
-                    explanation: "Ý thức không sao chụp y nguyên mà có khả năng khái quát, trừu tượng hóa, dự báo tương lai."
+                    options: [
+                        "Khả năng tạo ra tri thức mới, mô hình hóa đối tượng và dự báo trong tư duy",
+                        "Khả năng ghi nhớ thụ động các sự kiện quá khứ",
+                        "Khả năng phản xạ không điều kiện trước kích thích",
+                        "Sự lặp lại nguyên xi cảm giác trực tiếp"
+                    ],
+                    correct: 0, level: "Trung bình",
+                    explanation: "Đáp án đúng là A (Khả năng tạo ra tri thức mới, mô hình hóa đối tượng và dự báo trong tư duy). Tính sáng tạo của ý thức biểu hiện ở việc không sao chụp thụ động mà tổng hợp, mô hình hóa và dự báo tương lai trên cơ sở phản ánh hiện thực."
                 },
                 {
                     q: "Trong quan hệ vật chất và ý thức, vật chất quyết định ý thức về mặt nào?",
@@ -1030,7 +1043,237 @@
 
             ch3Extra.forEach(x => ch3.push({ q: x[0], options: x[1], correct: x[2], level: x[3], explanation: x[4] }));
 
-            return { ch1, ch2, ch3 };
+            // CHƯƠNG IV: NHẬN ĐỊNH & THỰC TIỄN (PHÂN LOẠI PHẠM TRÙ) - 100 câu độc lập
+            const ch4 = [
+                {
+                    q: "Nhận định sau thuộc phạm trù, nguyên lý hay quy luật nào của triết học Mác - Lênin?",
+                    quote: "“Doanh nghiệp mở rộng quy mô chi nhánh liên tục nhưng vẫn giữ mô hình quản trị cũ nên phát sinh xung đột nội bộ.”",
+                    options: ["Mâu thuẫn giữa nội dung và hình thức", "Tính bất biến của vật chất", "Phủ định siêu hình", "Thuyết bất khả tri"],
+                    correct: 0, level: "Dễ",
+                    explanation: "Quy mô hoạt động (nội dung) biến đổi nhưng bộ máy quản trị (hình thức) chưa điều chỉnh kịp, phản ánh mâu thuẫn trong cặp phạm trù Nội dung - Hình thức."
+                },
+                {
+                    q: "Tình huống thực tiễn dưới đây phản ánh rõ nhất nội dung triết học nào?",
+                    quote: "“Một ngân hàng thương mại thí điểm AI chấm điểm tín dụng tại chi nhánh đô thị trước khi nhân rộng toàn hệ thống.”",
+                    options: ["Thực tiễn là tiêu chuẩn kiểm nghiệm và mối quan hệ cái đơn nhất - cái chung", "Chủ nghĩa duy tâm chủ quan", "Phương pháp siêu hình máy móc", "Thuyết định mệnh địa lý"],
+                    correct: 0, level: "Trung bình",
+                    explanation: "Thử nghiệm thực tế giúp kiểm chứng tính đúng đắn của giải pháp và khái quát kinh nghiệm riêng thành chuẩn mực chung."
+                },
+                {
+                    q: "Nhận định sau thuộc lập trường triết học nào?",
+                    quote: "“Mọi biến cố tài chính đều do vận mệnh tiền định, con người không thể nhận thức hay can thiệp.”",
+                    options: ["Thuyết định mệnh / Bất khả tri", "Chủ nghĩa duy vật biện chứng", "Chủ nghĩa duy vật lịch sử", "Lý luận nhận thức duy vật"],
+                    correct: 0, level: "Dễ",
+                    explanation: "Nhận định phủ nhận cả tính quy luật khách quan có thể cải tạo lẫn khả năng nhận thức của con người."
+                },
+                {
+                    q: "Nhận định sau thuộc quy luật nào?",
+                    quote: "“Tích lũy kỹ năng phân tích dữ liệu và ngoại ngữ qua từng học kỳ giúp sinh viên đạt bước ngoặt nghề nghiệp khi ra trường.”",
+                    options: ["Quy luật chuyển hóa từ lượng sang chất", "Quy luật thống nhất và đấu tranh các mặt đối lập", "Quy luật phủ định của phủ định", "Quy luật cung - cầu"],
+                    correct: 0, level: "Dễ",
+                    explanation: "Quá trình tích lũy dần về lượng (kỹ năng, kiến thức) đạt tới điểm nút tạo nên sự chuyển hóa về chất (năng lực nghề nghiệp mới)."
+                },
+                {
+                    q: "Tình huống thực tiễn dưới đây minh họa cặp phạm trù nào?",
+                    quote: "“Giá cổ phiếu biến động mạnh theo tin đồn ngắn hạn, nhưng dài hạn vẫn xoay quanh sức khỏe tài chính thực của doanh nghiệp.”",
+                    options: ["Bản chất và hiện tượng", "Khả năng và hiện thực", "Nguyên nhân và nguyên cớ", "Cái chung và cái đơn nhất"],
+                    correct: 0, level: "Dễ",
+                    explanation: "Biến động giá ngắn hạn là hiện tượng (thậm chí có thể bóp méo tạm thời), còn nền tảng tài chính là bản chất chi phối."
+                },
+                {
+                    q: "Nhận định sau thuộc hình thái ý thức xã hội nào?",
+                    quote: "“Chuẩn mực liêm chính, bảo mật thông tin khách hàng được cộng đồng nghề nghiệp tài chính tự giác gìn giữ.”",
+                    options: ["Ý thức đạo đức", "Ý thức pháp quyền", "Ý thức tôn giáo", "Ý thức thẩm mỹ"],
+                    correct: 0, level: "Dễ",
+                    explanation: "Sự điều chỉnh hành vi dựa trên lương tâm, danh dự và dư luận nghề nghiệp đặc trưng cho ý thức đạo đức."
+                },
+                {
+                    q: "Tình huống sau phản ánh quy luật nào của Chủ nghĩa duy vật lịch sử?",
+                    quote: "“Ngân hàng số và thanh toán không chạm phát triển buộc khung pháp lý về định danh điện tử phải cập nhật tương ứng.”",
+                    options: ["QHSX và KTTT vận động phù hợp với trình độ phát triển của LLSX", "Tồn tại xã hội tách rời hoàn toàn ý thức xã hội", "Phủ định sạch trơn truyền thống", "Đấu tranh giai cấp là nguồn gốc của tự nhiên"],
+                    correct: 0, level: "Trung bình",
+                    explanation: "Công nghệ số (LLSX) phát triển kéo theo yêu cầu điều chỉnh quan hệ kinh tế và thiết chế pháp lý (KTTT)."
+                },
+                {
+                    q: "Nhận định sau thuộc cặp phạm trù nào?",
+                    quote: "“Một sự cố đường truyền nhỏ trở thành cái cớ để đối tác chấm dứt hợp đồng vốn đã rạn nứt từ trước.”",
+                    options: ["Nguyên nhân và nguyên cớ", "Bản chất và hiện tượng", "Nội dung và hình thức", "Tất nhiên và ngẫu nhiên"],
+                    correct: 0, level: "Trung bình",
+                    explanation: "Sự cố nhỏ chỉ là nguyên cớ bề ngoài, còn mâu thuẫn tích tụ trước đó mới là nguyên nhân thực sự."
+                },
+                {
+                    q: "Nhận định sau thuộc tính chất nào của chân lý?",
+                    quote: "“Chính sách lãi suất điều hành phù hợp với lạm phát năm 2020 chưa chắc còn tối ưu trong chu kỳ phục hồi năm 2026.”",
+                    options: ["Tính cụ thể của chân lý", "Tính bất biến tuyệt đối", "Tính chủ quan của chân lý", "Tính ngẫu nhiên"],
+                    correct: 0, level: "Trung bình",
+                    explanation: "Chân lý luôn gắn với điều kiện không gian, thời gian và hoàn cảnh lịch sử xác định."
+                },
+                {
+                    q: "Tình huống dưới đây thể hiện nguyên lý hoặc quan điểm nào?",
+                    quote: "“Khi đánh giá một dự án đầu tư xanh, cần xét đồng thời dòng tiền, công nghệ, tác động môi trường và chính sách.”",
+                    options: ["Quan điểm toàn diện", "Quan điểm phiến diện", "Chủ nghĩa duy tâm khách quan", "Phương pháp chiết trung"],
+                    correct: 0, level: "Dễ",
+                    explanation: "Xem xét dự án trong nhiều mối liên hệ qua lại và đa chiều là yêu cầu cốt lõi của quan điểm toàn diện."
+                },
+                {
+                    q: "Nhận định sau thuộc quy luật nào?",
+                    quote: "“Thế hệ ngân hàng hiện đại kế thừa hạ tầng cốt lõi của ngân hàng truyền thống nhưng số hóa toàn bộ quy trình ở trình độ cao hơn.”",
+                    options: ["Quy luật phủ định của phủ định", "Quy luật lượng - chất", "Quy luật mâu thuẫn", "Quy luật giá trị thặng dư"],
+                    correct: 0, level: "Trung bình",
+                    explanation: "Phủ định biện chứng vừa gạt bỏ hạn chế cũ vừa kế thừa có chọn lọc để phát triển theo đường xoáy ốc."
+                },
+                {
+                    q: "Nhận định sau phản ánh cặp phạm trù nào?",
+                    quote: "“Doanh nghiệp có nguồn vốn lớn và công nghệ tốt nhưng chỉ trở thành lợi thế cạnh tranh khi có chiến lược thị trường đúng.”",
+                    options: ["Khả năng và hiện thực", "Bản chất và hiện tượng", "Nguyên nhân và kết quả", "Cái riêng và cái chung"],
+                    correct: 0, level: "Trung bình",
+                    explanation: "Nguồn lực thuận lợi mới là khả năng; muốn biến thành hiện thực cần điều kiện và hành động chủ quan phù hợp."
+                },
+                {
+                    q: "Nhận định sau thuộc nguyên lý nào?",
+                    quote: "“Khủng hoảng chuỗi cung ứng ở một khu vực có thể lan sang giá năng lượng, lạm phát và tiêu dùng toàn cầu.”",
+                    options: ["Nguyên lý về mối liên hệ phổ biến", "Nguyên lý về sự đứng im tuyệt đối", "Chủ nghĩa duy vật siêu hình", "Thuyết nhị nguyên"],
+                    correct: 0, level: "Dễ",
+                    explanation: "Các bộ phận của nền kinh tế toàn cầu tác động, ràng buộc và chuyển hóa lẫn nhau."
+                },
+                {
+                    q: "Nhận định sau thuộc cặp phạm trù nào?",
+                    quote: "“Trong mọi nền kinh tế thị trường đều có quy luật cung cầu, nhưng cách vận hành cụ thể mang dấu ấn thể chế từng nước.”",
+                    options: ["Cái chung và cái riêng", "Tất nhiên và ngẫu nhiên", "Nội dung và hình thức", "Khả năng và hiện thực"],
+                    correct: 0, level: "Dễ",
+                    explanation: "Quy luật chung biểu hiện thông qua những đặc điểm riêng biệt của từng quốc gia."
+                },
+                {
+                    q: "Nhận định sau thuộc cặp phạm trù nào?",
+                    quote: "“Rủi ro lãi suất là xu hướng tất yếu của thị trường vốn, còn thời điểm xảy ra cú sốc cụ thể mang yếu tố ngẫu nhiên.”",
+                    options: ["Tất nhiên và ngẫu nhiên", "Bản chất và hiện tượng", "Nguyên nhân và kết quả", "Nội dung và hình thức"],
+                    correct: 0, level: "Trung bình",
+                    explanation: "Cái tất nhiên vạch đường đi cho mình thông qua vô số trường hợp ngẫu nhiên."
+                },
+                {
+                    q: "Tình huống thực tiễn sau phản ánh tính độc lập tương đối nào của ý thức xã hội?",
+                    quote: "“Dù thu nhập và đời sống đô thị đã đổi mới, một bộ phận cư dân vẫn giữ thói quen chi tiêu tiền mặt nhiều năm.”",
+                    options: ["Tính thường lạc hậu hơn tồn tại xã hội", "Tính vượt trước tuyệt đối", "Tính độc lập hoàn toàn", "Tính phi lịch sử"],
+                    correct: 0, level: "Dễ",
+                    explanation: "Thói quen, tâm lý xã hội thường biến đổi chậm hơn so với sự thay đổi của điều kiện kinh tế - vật chất."
+                },
+                {
+                    q: "Nhận định sau phản ánh tính chất nào của ý thức xã hội?",
+                    quote: "“Các mô hình cảnh báo rủi ro hệ thống giúp nhà quản lý nhận diện sớm nguy cơ trước khi khủng hoảng bùng phát.”",
+                    options: ["Khả năng vượt trước của ý thức xã hội", "Sự sao chép thụ động", "Chủ nghĩa duy tâm chủ quan", "Tính bất khả tri"],
+                    correct: 0, level: "Trung bình",
+                    explanation: "Ý thức khoa học tiên tiến có thể dự báo xu hướng vận động và định hướng hành động tương lai."
+                },
+                {
+                    q: "Nhận định sau thuộc khái niệm nào của Chủ nghĩa duy vật lịch sử?",
+                    quote: "“Hệ thống luật các tổ chức tín dụng, thanh tra ngân hàng và Tòa án kinh tế bảo vệ trật tự sở hữu và hợp đồng.”",
+                    options: ["Kiến trúc thượng tầng", "Lực lượng sản xuất", "Tồn tại xã hội", "Đối tượng lao động"],
+                    correct: 0, level: "Dễ",
+                    explanation: "Thiết chế pháp luật, nhà nước và tư pháp là bộ phận cấu thành kiến trúc thượng tầng."
+                },
+                {
+                    q: "Nhận định sau thuộc mối quan hệ nào trong Chương I?",
+                    quote: "“Đặt chỉ tiêu tăng trưởng tín dụng bất chấp nợ xấu và thanh khoản thị trường là biểu hiện của chủ quan duy ý chí.”",
+                    options: ["Vi phạm nguyên tắc tôn trọng khách quan trong quan hệ vật chất - ý thức", "Vận dụng đúng quy luật lượng - chất", "Phủ định biện chứng sáng tạo", "Nhận thức lý tính chuẩn xác"],
+                    correct: 0, level: "Trung bình",
+                    explanation: "Áp đặt ý muốn chủ quan bỏ qua điều kiện khách quan sẽ dẫn tới rủi ro hệ thống."
+                },
+                {
+                    q: "Tình huống thực tiễn sau minh họa phạm trù nào?",
+                    quote: "“Một startup fintech thất bại ở mô hình ví cũ nhưng rút ra bộ dữ liệu hành vi để xây dựng nền tảng quản trị rủi ro mới.”",
+                    options: ["Phủ định biện chứng có kế thừa", "Bước nhảy bảo thủ", "Ngụy biện logic", "Tồn tại độc lập của ý thức"],
+                    correct: 0, level: "Trung bình",
+                    explanation: "Cái mới không xóa bỏ toàn bộ kinh nghiệm trước đó mà giữ lại hạt nhân hữu ích để phát triển tiếp."
+                }
+            ];
+
+            const ch4Extra = [
+                ["“Nhận diện rủi ro đạo đức nhân viên qua cơ chế kiểm toán chéo và phân quyền.” thuộc nội dung nào?", ["Tổ chức quản lý trong QHSX và đấu tranh khắc phục mặt tiêu cực", "Định nghĩa vật chất của Lênin", "Thuyết nguyên tử cổ đại", "Bất khả tri luận"], 0, "Dễ", "Kiểm soát nội bộ phản ánh mặt tổ chức quản lý gắn với ý thức trách nhiệm của con người."],
+                ["“Cải cách thủ tục hành chính số giúp rút ngắn thời gian cấp phép đầu tư.” minh họa mối quan hệ nào?", ["KTTT (cải cách thể chế) tác động tích cực trở lại CSHT (hoạt động kinh tế)", "Vật chất tự sinh ra từ ý thức", "Đứng im tuyệt đối", "Cái riêng triệt tiêu cái chung"], 0, "Dễ", "Thể chế phù hợp tạo thuận lợi cho sản xuất kinh doanh phát triển."],
+                ["“Hai doanh nghiệp cùng ngành nhưng văn hóa ra quyết định khác nhau dẫn tới hiệu quả khác nhau.” thuộc phạm trù nào?", ["Cái chung và cái riêng", "Tất nhiên và ngẫu nhiên", "Nguyên nhân và nguyên cớ", "Độ và điểm nút"], 0, "Dễ", "Cùng đặc điểm chung của ngành nhưng mỗi doanh nghiệp có bản sắc riêng."],
+                ["“Chữa bệnh phải tìm gốc bệnh, không chỉ hạ sốt tạm thời.” phản ánh cặp phạm trù nào?", ["Nguyên nhân và kết quả / Bản chất và hiện tượng", "Khả năng và hiện thực", "Không gian và thời gian", "Chủ quan và khách quan"], 0, "Dễ", "Hạ sốt chỉ là xử lý triệu chứng bề mặt, tìm gốc mới giải quyết nguyên nhân."],
+                ["“Đầu tư R&D kéo dài nhiều năm chưa có lợi nhuận ngay nhưng tạo nền tảng bằng sáng chế.” thuộc quy luật nào?", ["Tích lũy lượng chuẩn bị cho bước nhảy về chất", "Phủ định siêu hình", "Thuyết nhị nguyên", "Ý thức quyết định vật chất"], 0, "Trung bình", "Giai đoạn đầu là tích lũy tri thức và năng lực kỹ thuật."],
+                ["“Báo cáo kiểm toán độc lập giúp nhà đầu tư phân biệt doanh nghiệp lành mạnh với doanh nghiệp làm đẹp số liệu.” thuộc cặp phạm trù nào?", ["Bản chất và hiện tượng", "Nội dung và hình thức", "Tất nhiên và ngẫu nhiên", "Cái đơn nhất và cái chung"], 0, "Dễ", "Số liệu bề mặt có thể ngụy trang, kiểm toán giúp tiếp cận thực chất."],
+                ["“Một quy định pháp luật ban hành nhưng thiếu hướng dẫn thi hành nên khó đi vào cuộc sống.” minh họa vấn đề gì?", ["Sự thiếu đồng bộ giữa ý thức pháp quyền, thiết chế và thực tiễn tổ chức", "Vận động cơ học thuần túy", "Tính bất biến của chân lý", "Chủ nghĩa duy tâm khách quan"], 0, "Trung bình", "Hiệu lực thực tiễn đòi hỏi đồng bộ cả quy phạm và cơ chế thực thi."],
+                ["“Khởi nghiệp đổi mới sáng tạo thất bại ở lần đầu nhưng tăng tỷ lệ thành công ở các vòng sau nhờ học từ sai lầm.” thuộc nội dung nào?", ["Con đường biện chứng của nhận thức và phát triển theo đường xoáy ốc", "Thuyết định mệnh", "Chủ nghĩa kinh nghiệm cực đoan", "Phủ định sạch trơn"], 0, "Trung bình", "Nhận thức và năng lực hoàn thiện dần qua kiểm nghiệm thực tiễn."],
+                ["“Đánh giá một chính sách trợ giá năng lượng cần đặt trong bối cảnh lạm phát và thu nhập thực tế.” thuộc quan điểm nào?", ["Quan điểm lịch sử - cụ thể", "Chủ nghĩa duy lý siêu hình", "Thuyết bất khả tri", "Cơ học cổ điển"], 0, "Dễ", "Tính đúng đắn phụ thuộc điều kiện kinh tế - xã hội cụ thể."],
+                ["“Doanh nghiệp chuyển từ gia công sang thiết kế sản phẩm mang thương hiệu riêng.” phản ánh yếu tố nào?", ["Nâng tầm LLSX và vị thế trong chuỗi giá trị", "Thu hẹp không gian xã hội", "Tách rời lao động khỏi ý thức", "Phủ nhận vai trò khoa học"], 0, "Dễ", "Chuyển dịch lên khâu có giá trị gia tăng cao hơn."],
+                ["“Áp dụng chuẩn mực ESG quốc tế nhưng điều chỉnh lộ trình phù hợp doanh nghiệp vừa và nhỏ.” thể hiện gì?", ["Vận dụng sáng tạo cái chung vào cái riêng", "Sao chép máy móc", "Từ bỏ chuẩn mực khách quan", "Chủ quan duy ý chí"], 0, "Trung bình", "Kết hợp chuẩn mực phổ quát với năng lực thực tế."],
+                ["“Một khoản vay được phê duyệt dựa trên hồ sơ giả tạo dẫn đến nợ xấu.” phản ánh mâu thuẫn nào?", ["Mâu thuẫn giữa hình thức hợp lệ giả tạo và nội dung rủi ro thực chất", "Quy luật bảo toàn năng lượng", "Độ và điểm nút", "Thuyết ngẫu nhiên thuần túy"], 0, "Trung bình", "Vẻ ngoài đúng thủ tục không đồng nghĩa an toàn tín dụng."],
+                ["“Phong trào đọc sách và học tập suốt đời lan tỏa trong cộng đồng sinh viên.” thuộc khái niệm nào?", ["Vận động của ý thức xã hội và phát triển nguồn nhân lực", "Vận động cơ học", "Phản ánh vật lý", "Tồn tại siêu hình"], 0, "Dễ", "Nâng cao tri thức cá nhân gắn với đời sống văn hóa cộng đồng."],
+                ["“Khi thị trường bất động sản đóng băng, tín dụng tiêu dùng và xây dựng cũng chịu sức ép.” thuộc nguyên lý nào?", ["Mối liên hệ phổ biến", "Tính bất biến của chất", "Chủ nghĩa duy tâm chủ quan", "Bất khả tri luận"], 0, "Dễ", "Các phân khúc thị trường liên thông và tác động lẫn nhau."],
+                ["“Đặt niềm tin tuyệt đối vào tin đồn mạng xã hội mà bỏ qua số liệu chính thống.” là biểu hiện của gì?", ["Nhận thức cảm tính/thiên kiến bị chi phối, thiếu kiểm chứng thực tiễn", "Chân lý khách quan", "Tư duy biện chứng hoàn chỉnh", "Thực nghiệm khoa học"], 0, "Dễ", "Thiếu đối chiếu với thực tiễn và nguồn tin kiểm chứng."],
+                ["“Tái cấu trúc nợ giúp doanh nghiệp vượt qua giai đoạn thanh khoản căng thẳng.” minh họa cặp phạm trù nào?", ["Khả năng và hiện thực / Điều kiện chuyển hóa", "Cái chung và cái đơn nhất", "Độ và điểm nút", "Bản chất và hiện tượng"], 0, "Trung bình", "Can thiệp đúng lúc giúp chuyển hóa khả năng phục hồi thành hiện thực."],
+                ["“Một quốc gia có tài nguyên dồi dào nhưng thiếu giáo dục và thể chế vẫn tăng trưởng chậm.” bác bỏ quan điểm nào?", ["Địa lý quyết định luận / Tài nguyên quyết định tuyệt đối", "Vai trò của LLSX", "Mối liên hệ phổ biến", "Tính khách quan của vật chất"], 0, "Trung bình", "Yếu tố con người, công nghệ và thể chế giữ vai trò then chốt."],
+                ["“Luật bảo vệ dữ liệu cá nhân ra đời sau khi thương mại điện tử bùng nổ.” phản ánh mối quan hệ nào?", ["Tồn tại xã hội quyết định ý thức xã hội (đặc biệt ý thức pháp quyền)", "Ý thức tạo ra quan hệ kinh tế từ hư vô", "Phủ định biện chứng", "Thuyết nhị nguyên"], 0, "Dễ", "Nhu cầu thực tiễn mới thúc đẩy hoàn thiện khung pháp lý."],
+                ["“Báo cáo tài chính hợp nhất phản ánh bức tranh toàn cảnh hơn từng công ty con riêng lẻ.” thuộc nguyên lý nào?", ["Tính chỉnh thể trong mối liên hệ phổ biến và tổng hợp nhận thức", "Chủ nghĩa duy vật tầm thường", "Thuyết bất khả tri", "Đứng im tuyệt đối"], 0, "Trung bình", "Nhìn tổng thể giúp tránh sai lệch cục bộ."],
+                ["“Khủng hoảng niềm tin có thể làm sụp đổ cả định chế tài chính có nền tảng vốn ban đầu tốt.” minh họa gì?", ["Sự tác động trở lại mạnh mẽ của yếu tố tâm lý - xã hội đối với kinh tế", "Vật chất không có tính khách quan", "Cơ học cổ điển", "Tính bất biến của thị trường"], 0, "Trung bình", "Ý thức và tâm lý xã hội có thể khuếch đại hoặc làm trầm trọng biến động kinh tế."],
+                ["“Một thuật toán gợi ý nội dung liên tục đẩy người dùng vào các luồng ý kiến cực đoan.” phản ánh gì?", ["Tác động của công cụ kỹ thuật lên quá trình hình thành ý thức xã hội", "Phủ định sạch trơn ngôn ngữ", "Chân lý tuyệt đối", "Tính ngẫu nhiên thuần túy"], 0, "Trung bình", "Công nghệ thông tin định hình môi trường tiếp nhận thông tin."],
+                ["“Kiểm thử stress-test ngân hàng trong kịch bản suy thoái sâu.” thuộc hình thức nào của nhận thức và thực tiễn?", ["Thực nghiệm mô phỏng phục vụ kiểm chứng và dự báo", "Chủ nghĩa duy tâm khách quan", "Tư duy siêu hình", "Thuyết định mệnh"], 0, "Trung bình", "Tạo tình huống kiểm chứng để đánh giá mức độ chịu đựng của hệ thống."],
+                ["“Một quy định cũ từng thúc đẩy xuất khẩu nay lại gây rào cản kỹ thuật.” minh họa quy luật nào?", ["Sự vận động, phát triển và mâu thuẫn giữa LLSX với QHSX/thiết chế", "Tính bất biến của quy luật kinh tế", "Chủ nghĩa duy tâm chủ quan", "Bất khả tri luận"], 0, "Trung bình", "Cái từng phù hợp ở giai đoạn trước có thể trở nên lạc hậu khi điều kiện đổi thay."],
+                ["“Phân biệt giữa lạm phát do cầu kéo và lạm phát do chi phí đẩy trước khi chọn công cụ.” thuộc nguyên tắc nào?", ["Phân tích đúng nguyên nhân và quan điểm lịch sử - cụ thể", "Ngụy biện đánh tráo khái niệm", "Chủ quan duy ý chí", "Bình quân chủ nghĩa"], 0, "Dễ", "Mỗi loại nguyên nhân đòi hỏi giải pháp điều hành khác nhau."],
+                ["“Một nghệ sĩ kết hợp dân ca truyền thống với nhạc điện tử hiện đại.” thuộc phạm trù nào?", ["Kế thừa biện chứng trong ý thức thẩm mỹ", "Phủ định siêu hình", "Đứng im tuyệt đối", "Thuyết bất khả tri"], 0, "Dễ", "Giữ bản sắc cốt lõi đồng thời đổi mới phương tiện biểu đạt."],
+                ["“Tăng lương tối thiểu đột ngột mà không gắn năng suất lao động dễ đẩy giá cả tăng cao.” phản ánh gì?", ["Quy luật thống nhất giữa LLSX, năng suất và quan hệ phân phối", "Ý thức tách rời vật chất", "Phủ định của phủ định", "Thuyết nhị nguyên"], 0, "Trung bình", "Phân phối phải tương thích với năng lực tạo ra giá trị thực."],
+                ["“Nhận định một chính sách chỉ qua một vài phản hồi trên mạng xã hội.” là sai lầm gì?", ["Nhận thức phiến diện, đồng nhất hiện tượng cục bộ với bản chất", "Quan điểm toàn diện", "Thực nghiệm khoa học", "Chân lý cụ thể"], 0, "Dễ", "Thiếu đại diện và thiếu kiểm chứng đa chiều."],
+                ["“Chuyển đổi xanh giúp giảm chi phí năng lượng dài hạn dù chi phí đầu tư ban đầu cao.” minh họa gì?", ["Mối quan hệ biện chứng giữa chi phí trước mắt và lợi ích lâu dài", "Chủ nghĩa duy tâm chủ quan", "Bất khả tri luận", "Cơ học cổ điển"], 0, "Trung bình", "Cân nhắc lợi ích trong khung thời gian dài hạn và phát triển bền vững."],
+                ["“Một tổ chức giữ nguyên cơ cấu cồng kềnh vì sợ mất quyền lợi cục bộ.” phản ánh yếu tố nào?", ["Sức ỳ lợi ích trong KTTT / bệnh hữu khuynh khi thực hiện bước nhảy", "Tính khách quan của tự nhiên", "Chân lý tuyệt đối", "Phản ánh sinh học"], 0, "Trung bình", "Lợi ích cục bộ thường cản trở cải cách thể chế."],
+                ["“Sử dụng nhiều chỉ báo kinh tế vĩ mô (CPI, PMI, tín dụng, việc làm) để đánh giá chu kỳ.” thuộc gì?", ["Hệ thống hóa nhận thức cảm tính và lý tính để tiếp cận bản chất", "Chủ nghĩa kinh nghiệm hẹp hòi", "Thuyết bất khả tri", "Ngụy biện"], 0, "Dễ", "Đa dạng hóa chỉ báo giúp giảm điểm mù phân tích."],
+                ["“Đưa giáo dục tài chính cá nhân vào trường học.” thuộc lĩnh vực nào?", ["Nâng cao ý thức xã hội và chất lượng nguồn nhân lực", "Định nghĩa vật chất", "Vận động cơ học", "Thuyết định mệnh"], 0, "Dễ", "Trang bị tri thức nền tảng cho hành vi kinh tế có trách nhiệm."],
+                ["“Một sáng kiến kỹ thuật ra đời từ nhu cầu tối ưu quy trình sản xuất thực tế.” khẳng định gì?", ["Thực tiễn là nguồn gốc và động lực của nhận thức", "Ý thức tự sinh ra tri thức", "Bất khả tri luận", "Chủ nghĩa duy tâm khách quan"], 0, "Dễ", "Nhu cầu thực tiễn thúc đẩy tìm tòi giải pháp mới."],
+                ["“Chấp nhận sai số thống kê trong mô hình dự báo kinh tế.” phản ánh tính chất nào?", ["Tính tương đối của nhận thức và chân lý", "Tính bất biến tuyệt đối", "Chủ nghĩa duy tâm chủ quan", "Phủ định siêu hình"], 0, "Trung bình", "Mô hình hóa luôn có giới hạn so với thực tế phức tạp."],
+                ["“Phối hợp chính sách tài khóa và chính sách tiền tệ.” minh họa nguyên lý nào?", ["Mối liên hệ phổ biến và tính thống nhất trong điều hành", "Cô lập siêu hình", "Thuyết nhị nguyên", "Đứng im tuyệt đối"], 0, "Dễ", "Hai công cụ bổ trợ nhau để đạt mục tiêu ổn định vĩ mô."],
+                ["“Một thương hiệu giữ uy tín nhờ minh bạch thông tin khi gặp sự cố sản phẩm.” thể hiện gì?", ["Thống nhất giữa trách nhiệm đạo đức, pháp lý và giá trị bền vững", "Chủ nghĩa duy tâm khách quan", "Ngụy biện", "Thuyết ngẫu nhiên"], 0, "Dễ", "Minh bạch giúp củng cố niềm tin xã hội dài hạn."],
+                ["“Đánh giá lại giả định kinh doanh sau đại dịch.” vận dụng nguyên tắc nào?", ["Tính cụ thể của chân lý và cập nhật theo thực tiễn", "Giáo điều bảo thủ", "Chủ nghĩa duy vật tầm thường", "Bất khả tri luận"], 0, "Dễ", "Điều chỉnh nhận thức khi bối cảnh thay đổi."],
+                ["“Phân biệt tin giả có chủ đích với lỗi đánh máy thông thường.” thuộc yêu cầu nào?", ["Phân tích bản chất, động cơ và mức độ của hiện tượng", "Đánh đồng mọi sai lệch", "Chủ quan duy ý chí", "Thuyết định mệnh"], 0, "Trung bình", "Không quy chụp khi chưa làm rõ bản chất sự việc."],
+                ["“Tự động hóa dây chuyền làm giảm lao động giản đơn nhưng tăng nhu cầu kỹ sư vận hành.” minh họa gì?", ["Chuyển dịch cơ cấu trong LLSX theo quy luật phát triển", "Xóa bỏ hoàn toàn lao động con người", "Đứng im tuyệt đối", "Chủ nghĩa duy tâm chủ quan"], 0, "Trung bình", "Biến đổi cấu trúc kỹ năng gắn với công nghệ mới."],
+                ["“Xây dựng văn hóa tuân thủ trong doanh nghiệp.” thuộc nội dung nào?", ["Gắn kết ý thức đạo đức và ý thức pháp quyền trong đời sống tổ chức", "Phủ nhận pháp luật", "Cơ học cổ điển", "Bất khả tri luận"], 0, "Dễ", "Tuân thủ trở thành thói quen tự giác thay vì chỉ đối phó."],
+                ["“Một dự án hạ tầng chậm tiến độ làm đội vốn và giảm hiệu quả kinh tế.” minh họa gì?", ["Mối quan hệ nhân - quả và tác động dây chuyền trong thực tiễn", "Tính độc lập tuyệt đối của ý thức", "Thuyết ngẫu nhiên", "Phủ định siêu hình"], 0, "Dễ", "Biến số thời gian và chi phí chi phối trực tiếp kết quả."],
+                ["“Đối thoại chính sách với doanh nghiệp trước khi ban hành thông tư.” thể hiện gì?", ["Gắn kết lý luận quản lý với thực tiễn và phản biện xã hội", "Chủ quan duy ý chí", "Giáo điều", "Bất khả tri luận"], 0, "Dễ", "Lắng nghe thực tiễn giúp giảm xung đột chính sách."],
+                ["“Phát triển kinh tế số đi đôi với an ninh mạng.” phản ánh cặp phạm trù nào?", ["Thống nhất và đấu tranh giữa mặt tích cực và thách thức phát sinh", "Đứng im tuyệt đối", "Chủ nghĩa duy tâm khách quan", "Thuyết định mệnh"], 0, "Dễ", "Mở rộng không gian số luôn đi kèm yêu cầu bảo vệ an toàn."],
+                ["“Một cải tiến nhỏ ở giao diện thanh toán giúp tăng tỷ lệ hoàn tất giao dịch.” minh họa gì?", ["Tác động của hình thức phù hợp đến hiệu quả thực hiện nội dung", "Vật chất không có tính khách quan", "Bất khả tri luận", "Ngụy biện"], 0, "Dễ", "Tối ưu trải nghiệm giúp hiện thực hóa mục tiêu kinh doanh."],
+                ["“Tránh đổ lỗi hoàn toàn cho yếu tố khách quan khi quản trị yếu kém.” phản ánh gì?", ["Cân bằng giữa tôn trọng khách quan và phát huy tính năng động chủ quan", "Chủ nghĩa duy vật tầm thường", "Thuyết định mệnh", "Bất khả tri luận"], 0, "Trung bình", "Không tuyệt đối hóa hoàn cảnh để né tránh trách nhiệm."],
+                ["“Kế thừa chuẩn mực kế toán quốc tế nhưng bổ sung chuẩn mực báo cáo địa phương.” thuộc gì?", ["Thống nhất cái chung và cái riêng trong hội nhập", "Phủ định sạch trơn", "Chủ nghĩa duy tâm chủ quan", "Đứng im tuyệt đối"], 0, "Trung bình", "Hội nhập có chọn lọc phù hợp đặc thù thể chế."],
+                ["“Một chính sách kích cầu ngắn hạn tạo tăng trưởng nhanh nhưng để lại dư nợ cao.” minh họa gì?", ["Kết quả đa chiều và quy luật lượng - chất trong điều hành vĩ mô", "Chân lý tuyệt đối đơn giản", "Bất khả tri luận", "Thuyết ngẫu nhiên"], 0, "Trung bình", "Cần đánh giá cả tác dụng tức thời lẫn hệ quả trung hạn."],
+                ["“Đào tạo lại kỹ năng số cho lao động trung niên.” phản ánh gì?", ["Chủ động thích ứng của chủ thể LLSX trước biến đổi công nghệ", "Phủ nhận vai trò kinh nghiệm", "Chủ nghĩa duy tâm khách quan", "Đứng im tuyệt đối"], 0, "Dễ", "Kết hợp kinh nghiệm tích lũy với năng lực mới."],
+                ["“Kiểm chứng giả thuyết thị trường bằng khảo sát thực địa thay vì phỏng đoán.” thuộc gì?", ["Nguyên tắc thực tiễn trong lý luận nhận thức duy vật biện chứng", "Chủ nghĩa duy lý cực đoan", "Thuyết bất khả tri", "Ngụy biện"], 0, "Dễ", "Dữ liệu thực địa giúp giảm sai lệch chủ quan."],
+                ["“Sự chuyển dịch từ kinh tế tuyến tính sang kinh tế tuần hoàn.” minh họa gì?", ["Phủ định biện chứng và phát triển bền vững trong quan hệ tự nhiên - xã hội", "Xóa bỏ sản xuất vật chất", "Thuyết định mệnh", "Chủ nghĩa duy tâm chủ quan"], 0, "Trung bình", "Tái sử dụng và tái chế tối ưu vòng đời tài nguyên."],
+                ["“Một quy chuẩn đạo đức nghề nghiệp được luật hóa thành quy định bắt buộc.” thể hiện gì?", ["Sự tương tác giữa các hình thái ý thức xã hội (đạo đức và pháp quyền)", "Tách rời hoàn toàn các hình thái ý thức", "Bất khả tri luận", "Cơ học cổ điển"], 0, "Trung bình", "Chuẩn mực xã hội chín muồi có thể được thể chế hóa."],
+                ["“Đánh giá năng lực cạnh tranh quốc gia qua đổi mới sáng tạo và năng suất.” thuộc gì?", ["Tiêu chí phát triển của LLSX trong thời kỳ hiện đại", "Chủ nghĩa duy vật tầm thường", "Thuyết ngẫu nhiên", "Đứng im tuyệt đối"], 0, "Dễ", "Năng suất và đổi mới là thước đo cốt lõi."],
+                ["“Một tổ chức trì hoãn chuyển đổi số vì lo ngại chi phí ban đầu.” phản ánh gì?", ["Bệnh hữu khuynh / tâm lý bảo thủ trước yêu cầu đổi mới", "Chân lý tuyệt đối", "Phủ định biện chứng", "Thuyết bất khả tri"], 0, "Dễ", "Ngại thay đổi dễ khiến tụt hậu khi thị trường chuyển dịch."],
+                ["“Cập nhật kiến thức pháp luật định kỳ cho đội ngũ tư vấn.” thuộc yêu cầu nào?", ["Tính cụ thể và vận động không ngừng của nhận thức", "Đứng im tuyệt đối", "Chủ nghĩa duy tâm chủ quan", "Thuyết định mệnh"], 0, "Dễ", "Khung pháp lý luôn cập nhật theo thực tiễn."],
+                ["“Phân biệt giữa khủng hoảng thanh khoản tạm thời và mất khả năng thanh toán.” minh họa gì?", ["Nhận diện đúng bản chất và mức độ của vấn đề để chọn giải pháp", "Đánh đồng mọi rủi ro", "Bất khả tri luận", "Ngụy biện"], 0, "Trung bình", "Sai chẩn đoán dẫn đến xử lý sai công cụ."],
+                ["“Xây dựng chỉ số hạnh phúc và phát triển con người bên cạnh GDP.” thể hiện gì?", ["Quan điểm phát triển toàn diện, lấy con người làm trung tâm", "Phủ nhận tăng trưởng kinh tế", "Chủ nghĩa duy tâm khách quan", "Đứng im tuyệt đối"], 0, "Dễ", "Tăng trưởng kinh tế phải gắn với chất lượng sống."],
+                ["“Một mô hình kinh doanh thành công ở thị trường này nhưng thất bại ở thị trường khác.” minh họa gì?", ["Tính cụ thể của chân lý và tác động của điều kiện khách quan", "Chủ nghĩa duy vật siêu hình", "Thuyết bất khả tri", "Ngụy biện"], 0, "Dễ", "Văn hóa, thu nhập và hạ tầng quyết định mức độ thích ứng."],
+                ["“Công khai quy trình xét duyệt và tiêu chí đánh giá.” thuộc nội dung nào?", ["Tăng cường tính minh bạch của thiết chế trong KTTT", "Chủ nghĩa duy tâm chủ quan", "Đứng im tuyệt đối", "Thuyết ngẫu nhiên"], 0, "Dễ", "Minh bạch hóa giảm chi phí giao dịch và nghi ngờ xã hội."],
+                ["“Đầu tư hạ tầng dữ liệu mở cho nghiên cứu khoa học.” phản ánh gì?", ["Thúc đẩy LLSX và quá trình xã hội hóa tri thức", "Bất khả tri luận", "Phủ định sạch trơn", "Thuyết định mệnh"], 0, "Trung bình", "Hạ tầng tri thức mở rộng năng lực sáng tạo chung."],
+                ["“Rà soát lại định mức chi phí sau khi giá nguyên liệu biến động.” thuộc gì?", ["Tôn trọng tính khách quan và điều chỉnh kế hoạch theo thực tế", "Chủ quan duy ý chí", "Thuyết nhị nguyên", "Đứng im tuyệt đối"], 0, "Dễ", "Kế hoạch cần linh hoạt trước biến động khách quan."],
+                ["“Tôn trọng sự khác biệt văn hóa trong đàm phán quốc tế.” thuộc nguyên tắc nào?", ["Quan điểm toàn diện và lịch sử - cụ thể", "Chủ nghĩa duy tâm khách quan", "Ngụy biện", "Thuyết bất khả tri"], 0, "Dễ", "Hiểu bối cảnh đối tác giúp hợp tác hiệu quả."],
+                ["“Một quy trình kiểm soát quá rườm rà làm giảm tốc độ phục vụ khách hàng.” minh họa gì?", ["Mâu thuẫn giữa hình thức quản lý và mục tiêu hiệu quả thực tiễn", "Đứng im tuyệt đối", "Thuyết định mệnh", "Chủ nghĩa duy tâm chủ quan"], 0, "Dễ", "Cần cân bằng kiểm soát rủi ro với tính linh hoạt."],
+                ["“Chuyển từ quản lý theo mệnh lệnh hành chính sang quản trị theo mục tiêu và kết quả.” thuộc gì?", ["Đổi mới phương thức tổ chức quản lý phù hợp trình độ phát triển", "Bất khả tri luận", "Phủ định sạch trơn", "Thuyết ngẫu nhiên"], 0, "Trung bình", "Tăng tự chủ và trách nhiệm giải trình."],
+                ["“Bảo tồn di sản kiến trúc đô thị kết hợp không gian sáng tạo công cộng.” minh họa gì?", ["Kế thừa biện chứng và phát triển hài hòa bản sắc", "Đứng im tuyệt đối", "Chủ nghĩa duy tâm chủ quan", "Ngụy biện"], 0, "Dễ", "Di sản sống động khi gắn với đời sống đương đại."],
+                ["“Đánh giá hiệu quả truyền thông chính sách qua mức độ hiểu đúng của người dân.” thuộc gì?", ["Kiểm nghiệm hiệu quả ý thức xã hội thông qua tác động thực tế", "Thuyết bất khả tri", "Chủ nghĩa duy vật tầm thường", "Thuyết định mệnh"], 0, "Dễ", "Truyền thông chỉ đạt mục tiêu khi thông điệp được tiếp nhận đúng."],
+                ["“Đa dạng hóa chuỗi cung ứng để giảm phụ thuộc vào một nguồn.” phản ánh gì?", ["Quản trị rủi ro dựa trên nhận thức về mối liên hệ và tính tất yếu biến động", "Chủ quan duy ý chí", "Đứng im tuyệt đối", "Ngụy biện"], 0, "Dễ", "Giảm điểm nghẽn đơn lẻ giúp tăng khả năng chống chịu."],
+                ["“Kết hợp dữ liệu định lượng và phỏng vấn sâu khi nghiên cứu hành vi.” thuộc gì?", ["Thống nhất giữa lượng - chất và nhận thức cảm tính - lý tính", "Thuyết bất khả tri", "Chủ nghĩa duy tâm khách quan", "Thuyết định mệnh"], 0, "Trung bình", "Bổ sung góc nhìn số liệu bằng ngữ cảnh thực tế."],
+                ["“Điều chỉnh chiến lược chuyển đổi số theo từng giai đoạn năng lực nhân sự.” thuộc gì?", ["Tuân thủ lộ trình tích lũy lượng và tính khả thi khách quan", "Chủ quan duy ý chí", "Phủ định sạch trơn", "Ngụy biện"], 0, "Dễ", "Tránh quá tải và đứt gãy vận hành."],
+                ["“Khuyến khích phản biện khoa học trong hội đồng thẩm định dự án.” thuộc gì?", ["Đấu tranh tư tưởng mang tính xây dựng để tiệm cận chân lý", "Thuyết bất khả tri", "Chủ nghĩa duy tâm chủ quan", "Đứng im tuyệt đối"], 0, "Dễ", "Phản biện giúp phát hiện điểm yếu trước khi triển khai."],
+                ["“Liên kết đào tạo giữa đại học và doanh nghiệp.” minh họa gì?", ["Gắn kết lý luận - đào tạo với thực tiễn sản xuất và phát triển LLSX", "Bất khả tri luận", "Thuyết định mệnh", "Ngụy biện"], 0, "Dễ", "Rút ngắn khoảng cách giữa giảng đường và thị trường lao động."],
+                ["“Quản trị khủng hoảng truyền thông dựa trên sự thật và cập nhật kịp thời.” thuộc gì?", ["Tôn trọng tính khách quan của thông tin và trách nhiệm xã hội", "Chủ quan duy ý chí", "Đứng im tuyệt đối", "Thuyết ngẫu nhiên"], 0, "Dễ", "Minh bạch kịp thời hạn chế suy diễn sai lệch."],
+                ["“Đánh giá tác động môi trường trước khi phê duyệt khu công nghiệp.” thuộc gì?", ["Nhận thức quy luật tác động qua lại giữa tự nhiên và hoạt động kinh tế", "Thuyết bất khả tri", "Chủ nghĩa duy tâm khách quan", "Ngụy biện"], 0, "Dễ", "Phòng ngừa hệ sinh thái bị tổn hại không thể đảo ngược."],
+                ["“Chuyển đổi phương thức thanh toán từ tiền mặt sang số hóa toàn diện cần hạ tầng và niềm tin.” thuộc gì?", ["Sự thống nhất giữa điều kiện vật chất - kỹ thuật và yếu tố ý thức xã hội", "Đứng im tuyệt đối", "Thuyết định mệnh", "Chủ nghĩa duy tâm chủ quan"], 0, "Trung bình", "Cả hạ tầng và thói quen đều phải sẵn sàng."],
+                ["“Phân tích nguyên nhân gốc rễ của sự cố hệ thống thay vì chỉ khởi động lại máy chủ.” thuộc gì?", ["Đi từ hiện tượng bề mặt tới bản chất và nguyên nhân thực sự", "Bất khả tri luận", "Chủ nghĩa kinh nghiệm hẹp hòi", "Ngụy biện"], 0, "Dễ", "Ngăn ngừa sự cố tái diễn trong tương lai."],
+                ["“Xây dựng bộ quy tắc ứng xử AI có trách nhiệm.” thuộc gì?", ["Định hướng giá trị và chuẩn mực pháp lý - đạo đức cho công nghệ mới", "Thuyết bất khả tri", "Đứng im tuyệt đối", "Thuyết ngẫu nhiên"], 0, "Trung bình", "Công nghệ phục vụ con người cần khung chuẩn mực rõ ràng."],
+                ["“So sánh hiệu quả trước và sau cải cách quy trình.” thuộc gì?", ["Dùng thực tiễn làm thước đo đánh giá sự phát triển", "Chủ quan duy ý chí", "Thuyết định mệnh", "Chủ nghĩa duy tâm khách quan"], 0, "Dễ", "Đối chiếu trực tiếp kết quả thực tế."],
+                ["“Nhận diện điểm nghẽn thể chế để ưu tiên cải cách trọng tâm.” thuộc gì?", ["Xác định mâu thuẫn chủ yếu và khâu đột phá trong phát triển", "Bất khả tri luận", "Đứng im tuyệt đối", "Ngụy biện"], 0, "Trung bình", "Tập trung nguồn lực vào mắt xích quyết định."],
+                ["“Tích hợp giáo dục đạo đức nghề nghiệp vào môn chuyên ngành.” thuộc gì?", ["Thống nhất giữa tri thức chuyên môn và ý thức xã hội", "Thuyết bất khả tri", "Chủ nghĩa duy tâm chủ quan", "Thuyết định mệnh"], 0, "Dễ", "Năng lực nghề nghiệp luôn gắn với trách nhiệm xã hội."],
+                ["“Cập nhật kịch bản ứng phó biến đổi khí hậu theo chu kỳ khoa học mới.” thuộc gì?", ["Tính phát triển và tính cụ thể của nhận thức khoa học", "Đứng im tuyệt đối", "Chủ nghĩa duy tâm khách quan", "Ngụy biện"], 0, "Dễ", "Khoa học liên tục điều chỉnh theo bằng chứng mới."],
+                ["“Đánh giá tính khả thi tài chính trước khi mở rộng thị trường xuất khẩu.” thuộc gì?", ["Phân biệt khả năng thực tế với kỳ vọng chủ quan", "Bất khả tri luận", "Thuyết định mệnh", "Chủ nghĩa duy tâm chủ quan"], 0, "Dễ", "Tránh mở rộng vượt quá năng lực chịu đựng."],
+                ["“Thúc đẩy bình đẳng cơ hội tiếp cận giáo dục và tín dụng vi mô.” thuộc gì?", ["Gắn kết phát triển kinh tế với tiến bộ và công bằng xã hội", "Đứng im tuyệt đối", "Thuyết ngẫu nhiên", "Chủ nghĩa duy tâm khách quan"], 0, "Dễ", "Mở rộng nền tảng phát triển cho nhiều nhóm dân cư."],
+                ["“Đối chiếu quy định trong nước với cam kết thương mại quốc tế khi rà soát hợp đồng.” thuộc gì?", ["Xem xét sự vật trong mối liên hệ phổ biến và hệ thống quy phạm", "Bất khả tri luận", "Chủ quan duy ý chí", "Ngụy biện"], 0, "Trung bình", "Tránh xung đột pháp lý đa tầng."]
+            ];
+
+            ch4Extra.forEach(x => ch4.push({ q: x[0], options: x[1], correct: x[2], level: x[3], explanation: x[4] }));
+
+            return { ch1, ch2, ch3, ch4 };
         }
 
         const QUESTION_BANK = buildBank();
@@ -1046,12 +1289,14 @@
         const userAnswers = {
             ch1: {}, // { questionIndexInBank: optionIndex }
             ch2: {},
-            ch3: {}
+            ch3: {},
+            ch4: {}
         };
         const chapterSubmitted = {
             ch1: false,
             ch2: false,
-            ch3: false
+            ch3: false,
+            ch4: false
         };
 
         // Exam State
@@ -1062,13 +1307,14 @@
         let examSecondsLeft = 35 * 60;
         let examStartTime = 0;
 
-        // 5 Đề thi thử độc lập (mỗi đề 20 câu tổng hợp cả 3 chương)
+        // 5 Đề thi thử độc lập (mỗi đề 20 câu tổng hợp cả 4 chương)
         function getExamQuestions(examId) {
             const offset = (examId - 1) * 7;
             const picked = [];
-            for (let i = 0; i < 7; i++) picked.push({ ...QUESTION_BANK.ch1[(offset + i * 3) % 100], origin: 'Chương I' });
-            for (let i = 0; i < 7; i++) picked.push({ ...QUESTION_BANK.ch2[(offset + i * 3) % 100], origin: 'Chương II' });
-            for (let i = 0; i < 6; i++) picked.push({ ...QUESTION_BANK.ch3[(offset + i * 3) % 100], origin: 'Chương III' });
+            for (let i = 0; i < 5; i++) picked.push({ ...QUESTION_BANK.ch1[(offset + i * 3) % 100], origin: 'Chương I' });
+            for (let i = 0; i < 5; i++) picked.push({ ...QUESTION_BANK.ch2[(offset + i * 3) % 100], origin: 'Chương II' });
+            for (let i = 0; i < 5; i++) picked.push({ ...QUESTION_BANK.ch3[(offset + i * 3) % 100], origin: 'Chương III' });
+            for (let i = 0; i < 5; i++) picked.push({ ...QUESTION_BANK.ch4[(offset + i * 3) % 100], origin: 'Chương IV' });
             return picked;
         }
 
@@ -1366,7 +1612,7 @@
                                 <span class="text-xs text-zinc-400">35 phút</span>
                             </div>
                             <h3 class="font-serif text-xl font-bold text-ivory mb-1">Đề thi thử số ${i}</h3>
-                            <p class="text-xs text-ivoryMuted/70 mb-4">20 câu hỏi tổng hợp cả 3 chương (7 câu Chương I, 7 câu Chương II, 6 câu Chương III).</p>
+                            <p class="text-xs text-ivoryMuted/70 mb-4">20 câu hỏi tổng hợp cả 4 chương (mỗi chương 5 câu: I, II, III, IV).</p>
                         </div>
                         <div class="pt-3 border-t border-zinc-800 flex items-center justify-between">
                             <div class="text-xs text-zinc-400">
