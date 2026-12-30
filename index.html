@@ -1401,6 +1401,30 @@
         const HISTORY_KEY = 'hub_triet_exam_history_v2';
         let memoryHistory = [];
 
+        // Trộn vị trí A/B/C/D: cứ mỗi 4 câu, đáp án đúng rơi đủ vào 4 vị trí theo thứ tự ngẫu nhiên
+        const ORDERS = (function permute(rest) {
+            return rest.length ? rest.flatMap(x => permute(rest.filter(y => y !== x)).map(p => [x, ...p])) : [[]];
+        })([0, 1, 2, 3]);
+
+        function mixAnswers(questions) {
+            let deck = [];
+            questions.forEach(q => {
+                if (!deck.length) deck = shuffle([0, 1, 2, 3]);
+                const target = deck.pop();
+                // Các phương án đánh số (1), (2), (3) giữ nguyên thứ tự với nhau
+                const numbered = i => /\(\d\)\.?\s*$/.test(q.options[i]) && !/^(Tất cả|Cả)/.test(q.options[i]);
+                const valid = ORDERS.filter(o => {
+                    const n = o.filter(numbered);
+                    return n.every((v, k) => k === 0 || n[k - 1] < v);
+                });
+                const hit = valid.filter(o => o[target] === q.correct);
+                const order = shuffle(hit.length ? hit : valid)[0];
+                q.options = order.map(i => q.options[i]);
+                q.correct = order.indexOf(q.correct);
+            });
+            return questions;
+        }
+
         function shuffle(list) {
             const a = [...list];
             for (let i = a.length - 1; i > 0; i--) {
@@ -1410,13 +1434,15 @@
             return a;
         }
 
+        Object.values(QUESTION_BANK).forEach(mixAnswers);
+
         function getExamQuestions() {
             // 17 + 17 + 16 câu; chương lấy 16 câu được chọn ngẫu nhiên
             const counts = [17, 17, 17];
             counts[Math.floor(Math.random() * 3)] = 16;
             const picked = ['I', 'II', 'III'].flatMap((name, c) =>
                 shuffle(QUESTION_BANK['ch' + (c + 1)]).slice(0, counts[c]).map(q => ({ ...q, origin: 'Chương ' + name })));
-            return shuffle(picked);
+            return mixAnswers(shuffle(picked));
         }
 
         function loadHistory() {
@@ -1714,6 +1740,7 @@
         function resetChapter() {
             showModal("Làm lại chương này?", "Toàn bộ đáp án bạn đã chọn trong chương hiện tại sẽ bị xóa để bắt đầu lại.", () => {
                 userAnswers[currentTab] = {};
+                mixAnswers(QUESTION_BANK[currentTab]);
                 chapterSubmitted[currentTab] = false;
                 currentQuestionIndex = 0;
                 renderCurrentQuestion();
